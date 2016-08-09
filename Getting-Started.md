@@ -39,7 +39,7 @@ As it can be seen, the `launch configuration` is initialized with the input mode
 
 We show a `launch configuration` ready to be executed. In this case, all the intermediate files will be saved in the workspace. This is, however, only an option since all the intermediate transformation steps are executed in a transparent way. Once the user clicks on the `Run` button, the simulation starts.
 
-The simulation can be tracked and controlled using the `Debug` perspective as shown in the next figure. In the figure, two key `views` can be identified: the `Debug` view and the `Console` view. The former shows information about the `Simulation process} (identifier, state, exit value, etc.); while the latter shows the messages that the simulation process dumps into the standard out and the standard error streams. In the case of `GreatSPN`, these messages allow to monitor the accuracy achieved by the running process and the number of simulation steps that have been already performed.
+The simulation can be tracked and controlled using the `Debug` perspective as shown in the next figure. In the figure, two key `views` can be identified: the `Debug` view and the `Console` view. The former shows information about the `Simulation process` (identifier, state, exit value, etc.); while the latter shows the messages that the simulation process dumps into the standard out and the standard error streams. In the case of `GreatSPN`, these messages allow to monitor the accuracy achieved by the running process and the number of simulation steps that have been already performed.
 
 
 ![Running a simulation in the `Debug` perspective](https://github.com/dice-project/DICE-Simulation/raw/master/doc/images/screenshots/0017.png)
@@ -48,9 +48,7 @@ As the image shows, it is also possible to stop the simulation process at any mo
 
 ![Detail of the stop button, which force terminates a simulation](https://github.com/dice-project/DICE-Simulation/raw/master/doc/images/screenshots/0013.png)
 
-When the simulation finishes, the user can still access the simulation console and the simulation process information (until he/she cleans the `Debug` view using the corresponding button).
-
-![Detail of the stop button, which force terminates a simulation](https://github.com/dice-project/DICE-Simulation/raw/master/doc/images/screenshots/0014.png)
+When the simulation finishes, the user can still access the simulation console and the simulation process information (until he/she cleans the `Debug` view using the corresponding button). ![Detail of the stop button, which force terminates a simulation](https://github.com/dice-project/DICE-Simulation/raw/master/doc/images/screenshots/0014.png)
 
 As the image shows, the simulation process has finished correctly (exit value is 0).
 
