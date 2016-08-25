@@ -4,7 +4,7 @@ Next figure shows a general view of the Papyrus modeling perspective. On the lef
 
 ![General view of the `Papyrus` modeling perspective in Eclipse/DICE-IDE](https://github.com/dice-project/DICE-Simulation/raw/master/doc/images/screenshots/0000.png)
 
-The model itself is depicted in the canvas of the `Model Editor`. Profiles, stereotypes and tagged values are defined using the `Properties` view.
+The model itself is depicted in the canvas of the `Model Editor` (first image). Profiles, stereotypes and tagged values are defined using the `Properties` view.
 The following images show in the `Properties` view some tagged values (of the `GaStep` MARTE stereotype) that are applied to some model elements. Specifically, the first figure shows the `host demand` tagged value of the `M1` element (defined as `(value=0.5, unit=s, statQ=mean, source=assm)`), while the second one shows the `prob` tagged value of the control flow between `M2` and `R3` (`(value=$p1`ce=assm`)`). `Tagged values` are specified in Papyrus-MARTE using the so-called `Value Specification Modeling` language. As it can be seen, a variable (`$p1`) has been used for the latter (we will explain more on variables later on this section). 
 
 ![`Host demand` tagged value of the `M1` element, prototyped as `GaStep` from `MARTE}](https://github.com/dice-project/DICE-Simulation/raw/master/doc/images/screenshots/0002.png)
@@ -25,40 +25,40 @@ First, we show how a new `launch configuration` -- which controls a `Simulation 
 ![The `Run Configurations` window showing the `Simulator GUI (Configurator module)`](https://github.com/dice-project/DICE-Simulation/raw/master/doc/images/screenshots/0008.png)
 
 
-It is possible to directly create a new `launch configuration` from an existing model using the contextual menu shown in the figure.
+It is possible to directly create a new `launch configuration` from an existing model using the contextual menu shown in the following figure.
 
 ![Create a new `Simulation -- launch configuration` from a workspace model](https://github.com/dice-project/DICE-Simulation/raw/master/doc/images/screenshots/0004.png)
 
-The pre-configured launch configuration that is created is shown in the figure.
+The pre-configured launch configuration that is created is shown in the next figure.
 
 ![A newly created `Simulation -- launch configuration` with the intial values](https://github.com/dice-project/DICE-Simulation/raw/master/doc/images/screenshots/0009.png)
 
-As it can be seen, the `launch configuration` is initialized with the input model. This model is analysed searching for variables that need to be initialized. The table shown at the bottom of the figure is then used to customize the variables' values.
+As it can be seen in the previous image, the `launch configuration` is initialized with the input model. This model is analysed searching for variables that need to be initialized. The table shown at the bottom of that figure is then used to customize the variables' values.
 
 ![A `Simulation -- launch configuration` ready to be executed](https://github.com/dice-project/DICE-Simulation/raw/master/doc/images/screenshots/0010.png)
 
-We show a `launch configuration` ready to be executed. In this case, all the intermediate files will be saved in the workspace. This is, however, only an option since all the intermediate transformation steps are executed in a transparent way. Once the user clicks on the `Run` button, the simulation starts.
+In the previus picture, we show a `launch configuration` ready to be executed. In this case, all the intermediate files will be saved in the workspace. This is, however, only an option since all the intermediate transformation steps are executed in a transparent way. Once the user clicks on the `Run` button, the simulation starts.
 
 The simulation can be tracked and controlled using the `Debug` perspective as shown in the next figure. In the figure, two key `views` can be identified: the `Debug` view and the `Console` view. The former shows information about the `Simulation process` (identifier, state, exit value, etc.); while the latter shows the messages that the simulation process dumps into the standard out and the standard error streams. In the case of `GreatSPN`, these messages allow to monitor the accuracy achieved by the running process and the number of simulation steps that have been already performed.
 
 
 ![Running a simulation in the `Debug` perspective](https://github.com/dice-project/DICE-Simulation/raw/master/doc/images/screenshots/0017.png)
 
-As the image shows, it is also possible to stop the simulation process at any moment by using the `Stop` button of the GUI.
+As the following image shows, it is also possible to stop the simulation process at any moment by using the `Stop` button of the GUI.
 
 ![Detail of the stop button, which force terminates a simulation](https://github.com/dice-project/DICE-Simulation/raw/master/doc/images/screenshots/0013.png)
 
 When the simulation finishes, the user can still access the simulation console and the simulation process information (until he/she cleans the `Debug` view using the corresponding button). ![Detail of the stop button, which force terminates a simulation](https://github.com/dice-project/DICE-Simulation/raw/master/doc/images/screenshots/0014.png)
 
-As the image shows, the simulation process has finished correctly (exit value is 0).
+As the next image shows, the simulation process has finished correctly (exit value is 0).
 
 ![A finished simulation in the Debug perspective](https://github.com/dice-project/DICE-Simulation/raw/master/doc/images/screenshots/0018.png)
 
-Form the `Debug` view is also possible to open a window with the simulation process properties. The screenshot shows the properties of an example simulation. In this screenshot we can observe relevant data such as date/time in which the process was launched, process id, and raw results of the simulation.
+Form the `Debug` view is also possible to open a window with the simulation process properties. The next screenshot shows the properties of an example simulation. In this screenshot we can observe relevant data such as date/time in which the process was launched, process id, and raw results of the simulation.
 
 ![Properties of a finished simulation](https://github.com/dice-project/DICE-Simulation/raw/master/doc/images/screenshots/0015.png)
 
-Next image shows the normal workspace perspective once the simulation has finished. As it can be observed, in the `Test/temp` folder a set of files have been created. These are the intermediate files we previously choose to save in the workspace. These files are:
+The last image shows the normal workspace perspective once the simulation has finished. As it can be observed, in the `Test/temp` folder a set of files have been created. These are the intermediate files we previously choose to save in the workspace. These files are:
   * dump.pnconfig --- The configuration model.
   This file is automatically generated by the `Configuration` module of the `Simulator GUI`.
   * net.pnml.xmi --- An EMF representation of the PNML file that represents the Petri net corresponding to the model to be analysed.
