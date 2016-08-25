@@ -48,7 +48,7 @@ As the following image shows, it is also possible to stop the simulation process
 
 ![Detail of the stop button, which force terminates a simulation](https://github.com/dice-project/DICE-Simulation/raw/master/doc/images/screenshots/0013.png)
 
-When the simulation finishes, the user can still access the simulation console and the simulation process information (until he/she cleans the `Debug` view using the corresponding button). ![Detail of the stop button, which force terminates a simulation](https://github.com/dice-project/DICE-Simulation/raw/master/doc/images/screenshots/0014.png)
+When the simulation finishes, the user can still access the simulation console and the simulation process information (until he/she cleans the `Debug` view using the corresponding button ![Detail of the stop button, which force terminates a simulation](https://github.com/dice-project/DICE-Simulation/raw/master/doc/images/screenshots/0014.png) ).
 
 As the next image shows, the simulation process has finished correctly (exit value is 0).
 
