@@ -4,8 +4,8 @@ Next figure shows a general view of the Papyrus modeling perspective. On the lef
 
 ![General view of the `Papyrus` modeling perspective in Eclipse/DICE-IDE](https://github.com/dice-project/DICE-Simulation/raw/master/doc/images/screenshots/0000.png)
 
-The model itself is depicted in the canvas of the `Model Editor` (first image). Profiles, stereotypes and tagged values are defined using the `Properties` view.
-The following images show in the `Properties` view some tagged values (of the `GaStep` MARTE stereotype) that are applied to some model elements. Specifically, the first figure shows the `host demand` tagged value of the `M1` element (defined as `(value=0.5, unit=s, statQ=mean, source=assm)`), while the second one shows the `prob` tagged value of the control flow between `M2` and `R3` (`(value=$p1`ce=assm`)`). `Tagged values` are specified in Papyrus-MARTE using the so-called `Value Specification Modeling` language. As it can be seen, a variable (`$p1`) has been used for the latter (we will explain more on variables later on this section). 
+The model itself is depicted in the canvas of the `Model Editor`. Profiles, stereotypes and tagged values are defined using the `Properties` view.
+The following images show in the `Properties` view some tagged values (of the `GaStep` MARTE stereotype) that are applied to some model elements. Specifically, the first figure shows the `host demand` tagged value of the `M1` element (defined as `(value=0.5, unit=s, statQ=mean, source=assm)`), while the second one shows the `prob` tagged value of the control flow between `M2` and `R3` (`(value=$p1 ce=assm)`). `Tagged values` are specified in Papyrus-MARTE using the so-called `Value Specification Modeling` language. As it can be seen, a variable (`$p1`) has been used for the latter (we will explain more on variables later on this section). 
 
 ![`Host demand` tagged value of the `M1` element, prototyped as `GaStep` from `MARTE}](https://github.com/dice-project/DICE-Simulation/raw/master/doc/images/screenshots/0002.png)
 
@@ -29,9 +29,9 @@ It is possible to directly create a new `launch configuration` from an existing 
 
 ![Create a new `Simulation -- launch configuration` from a workspace model](https://github.com/dice-project/DICE-Simulation/raw/master/doc/images/screenshots/0004.png)
 
-The pre-configured launch configuration that is created is shown in the next figure.
+The pre-configured launch configuration that is created is shown in the next figure. It includes the information of the model that will be analysed.
 
-![A newly created `Simulation -- launch configuration` with the intial values](https://github.com/dice-project/DICE-Simulation/raw/master/doc/images/screenshots/0009.png)
+![A newly created `Simulation -- launch configuration` with the initial values](https://github.com/dice-project/DICE-Simulation/raw/master/doc/images/screenshots/0009.png)
 
 As it can be seen in the previous image, the `launch configuration` is initialized with the input model. This model is analysed searching for variables that need to be initialized. The table shown at the bottom of that figure is then used to customize the variables' values.
 
