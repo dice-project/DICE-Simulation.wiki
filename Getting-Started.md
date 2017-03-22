@@ -12,7 +12,7 @@ The following images show in the `Properties` view some tagged values (of the `G
 
 ![`Prob` tagged value of the control flow between `M2` and `R3`, prototyped as `GaStep` from `MARTE`](https://github.com/dice-project/DICE-Simulation/raw/master/doc/images/screenshots/0003.png)
 
-Next, we show the drop-down button that is used to open the `Launch Configurations...` window, in which the `Simulator GUI` has been integrated.
+A SSH connection to the simulation server must be provided before launching the simulation. The simulation server hosts the GreatSPN tool, which is in charge of computing the performance metrics selected by the user. The SSH connection is configured in Eclipse - Window - Simulation Tools - SSH connection. Next, we show the drop-down button that is used to open the `Launch Configurations...` window, in which the `Simulator GUI` has been integrated.
 
 ![Open the `Run Configurations\ldots} window](https://github.com/dice-project/DICE-Simulation/raw/master/doc/images/screenshots/0005.png)
 
