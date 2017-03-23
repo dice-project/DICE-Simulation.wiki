@@ -1,3 +1,23 @@
+## v0.5.1 - Minor alpha release
+* Fix Storm performance transformation
+
+## v0.5.0 - Mayor alpha release
+* Add evaluation of reliability MTTF in Storm topologies
+
+## v0.4.2 - Minor alpha release
+* Improve declaration of dependencies for automating installation
+
+## v0.4.0 - Mayor alpha release
+* Add support of Hadoop techology
+* Improved support of Storm technology
+* Add reliability analysis at DPIM
+* Add what-if analysis at DPIM and DTSM
+* Enhanced computation of results
+* Bug fix
+
+## v0.3.3 - Minor alpha release
+* Support custom paths for the WNSIM binary
+
 ## v0.3.2 - Major alpha release
 * Reorganize transformations
 * Refactor code and move some helpers into a library
