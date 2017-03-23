@@ -13,6 +13,7 @@
 * Add reliability analysis at DPIM
 * Add what-if analysis at DPIM and DTSM
 * Enhanced computation of results
+* Reorganize sources to build with maven and tycho
 * Bug fix
 
 ## v0.3.3 - Minor alpha release
