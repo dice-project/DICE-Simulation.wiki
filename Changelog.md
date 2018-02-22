@@ -1,3 +1,37 @@
+## v0.6.5 - Minor alpha release
+* Bug fix: DICE Simulator can now process the results of new GreatSPN versions (i.e., DICE Simulator parses the stdout of the WNSIM binary)
+
+## v0.6.4 - Minor alpha release
+* Improvement in the computation of the performance calculators for DPIM-Sequence Diagrams (i.e., response time and throughput).
+
+## v0.6.3 - Minor alpha release
+* Bug fixing in performance calculators of DPIM-Sequence Diagrams
+* Updated examples (DPIM/Sequence and activity diagram)
+
+
+## v0.6.2 - Minor alpha release
+* Changes in Simulation UI plugin.
+** category of invocation registry
+** allocation of Simulation tool in DICE Tools menu
+** remove sub-menu
+
+## v0.6.1 - Minor alpha release
+* SLA management and plotting
+* Minor changes in NFP management for Hadoop
+* Support for Erlang and deterministic distributions
+* Accommodation of Spark transformation to new stereotype names in v0.12.1 of DICE-Profiles
+
+## v0.6.0 - Major alpha release
+* Spark transformation and performance simulation
+* Reliability for Hadoop and Spark
+* Local simulator for reliability (R(t)) in Spark
+* Bug Fix in Haddop and Storm M2M transformations
+
+## v0.5.2 - Minor alpha release
+* Bug fix in Reliability DPIM transformation
+* Installation count
+* Version update
+
 ## v0.5.1 - Minor alpha release
 * Fix Storm performance transformation
 
