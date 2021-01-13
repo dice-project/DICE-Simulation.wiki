@@ -10,10 +10,10 @@
 
 
 ## v0.6.2 - Minor alpha release
-* Changes in Simulation UI plugin.
-** category of invocation registry
-** allocation of Simulation tool in DICE Tools menu
-** remove sub-menu
+* Changes in Simulation UI plugin:
+  * Category of invocation registry
+  * Allocation of Simulation tool in DICE Tools menu
+  * Remove sub-menu
 
 ## v0.6.1 - Minor alpha release
 * SLA management and plotting
@@ -25,7 +25,7 @@
 * Spark transformation and performance simulation
 * Reliability for Hadoop and Spark
 * Local simulator for reliability (R(t)) in Spark
-* Bug Fix in Haddop and Storm M2M transformations
+* Bug Fix in Hadoop and Storm M2M transformations
 
 ## v0.5.2 - Minor alpha release
 * Bug fix in Reliability DPIM transformation
@@ -35,7 +35,7 @@
 ## v0.5.1 - Minor alpha release
 * Fix Storm performance transformation
 
-## v0.5.0 - Mayor alpha release
+## v0.5.0 - Major alpha release
 * Add evaluation of reliability MTTF in Storm topologies
 
 ## v0.4.2 - Minor alpha release
@@ -48,7 +48,7 @@
 * Add what-if analysis at DPIM and DTSM
 * Enhanced computation of results
 * Reorganize sources to build with maven and tycho
-* Bug fix
+* Other bug fixes
 
 ## v0.3.3 - Minor alpha release
 * Support custom paths for the WNSIM binary
@@ -71,8 +71,8 @@
 
 ## v0.2.0 - Major alpha release
 * Update target platform to Neon
-	* Update to Java 8
-	* Fix compatibility with Papyrus 2.0
+  * Update to Java 8
+  * Fix compatibility with Papyrus 2.0
 * Update M2T files
 * Update M2M transformations to match new models and improve error handling
 * Update transformations and utils to match new tool infos
@@ -117,4 +117,4 @@
 * Refactor the local connection provider
 * Add better simulation ID handling
 
-## v0.1.1 - First alpha release
+## v0.1.0 - First alpha release
