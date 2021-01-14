@@ -16,5 +16,5 @@
 
 ## Additional resources
 
-* [Links and References](Links-and-References)
+* [Publications, References and Links](Links-and-References)
 * [Changelog](Changelog)
