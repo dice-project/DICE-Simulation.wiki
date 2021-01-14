@@ -17,7 +17,6 @@
 * Fix code parsing WNSIM output
 * Other code and documentation enhancements and cleanups
 
-
 ## v0.6.5 - Minor alpha release
 * Bug fix: DICE Simulator can now process the results of new GreatSPN versions (i.e., DICE Simulator parses the stdout of the WNSIM binary)
 
