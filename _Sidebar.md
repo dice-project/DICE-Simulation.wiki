@@ -3,11 +3,12 @@
 * [Introduction](Home)
 * [Prerequisites](Prerequisites)
 * [Installing the tool](Installation)
-* [Old versions archive](Archived-Update-Sites)
+* [Versions archive](Archived-Update-Sites)
 
 ## Using the DICE Simulation Tool
 
-* [Getting Started](Getting-Started)
+* [First Steps: Setting up the environment](First-Steps)
+* [Getting Started: An illustrative example](Getting-Started)
 
 ## Developer resources
 

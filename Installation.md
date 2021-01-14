@@ -2,6 +2,8 @@
 
 The recommended way to install the DICE Simulation Tool from scratch is just using the [Eclipse installer](https://www.eclipse.org/downloads/packages/installer).
 
+**IMPORTANT:** The Eclipse installer installs everything on demand using your Internet connection. The installation may take a long time in slow connections and may be affected by traffic peaks in the Eclipse mirrors.
+
 You have several alternative ways of using the Eclipse installer to install the DICE Simulation tool.
 
 ### Option A1: Using the installer in portable mode
@@ -32,4 +34,4 @@ Once you already have a permanent installer in your system, you can simply open 
 
 In the running Eclipse instance, go to `Help -> Install New Software...` and use http://dice-project.github.io/DICE-Simulation/updates as the URL for the update site to install the latest versions.
 
-To install older versions, please check the list of *Archived Update Sites* and the compatibility between Eclipse and the DICE Simulation Tool versions.
+To install older versions, please check the list of [Archived Update Sites](Archived-Update-Sites) and the [compatibility between Eclipse and the DICE Simulation Tool versions](Compatibility-between-Eclipse-versions-and-the-DICE-Simulation-Tools).
