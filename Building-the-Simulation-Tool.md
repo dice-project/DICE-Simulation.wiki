@@ -2,9 +2,11 @@
 
 The DICE Simulation Tool is built with [maven](https://maven.apache.org/) and [Tycho](http://www.eclipse.org/tycho/). You only need a working installation of maven to build the DICE Simulation Tool by your own.
 
-To build the plugins and create an update site, simply execute:
+To build the plugins and create an update site, simply clone this repository, and execute the `clean` and `verify` maven phases in the root of the project. I.e.:
 
 ```
+git clone https://github.com/dice-project/DICE-Simulation.git
+cd DICE-Simulation
 mvn clean verify
 ```
 
