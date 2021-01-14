@@ -1,3 +1,26 @@
-* [Eclipse Neon](https://projects.eclipse.org/releases/neon)
-* [GreatSPN 2.0.](http://www.di.unito.it/~greatspn/index.html)
+## Eclipse and Java Runtime
+
+The DICE Simulation Tool extends the Eclipse platform to provide its IDE. Please check the 
+
+## GreatSPN
+
+In order to execute simulations, the DICE Simulation Tool requires an installation of [GreatSPN](https://github.com/greatspn/SOURCES) running on a Linux server and accessible via SSH.
+Fortunately, we provide a Docker image to execute GreatSPN, which can be executed in any of the supported platforms (Linux, Windows and MacOSX).
+
+See https://docs.docker.com/get-docker/ for the Docker installation instructions.
+
+Once you have Docker up and running in your system, simply start a docker image by running (you may need to execute docker commands as root using `sudo`):
+
+```
+docker run --rm --publish 2222:22 --env SSH_USERNAME=user --env SSH_USERPASS=password --name greatspn abelgomez/greatspn 
+```
+
+After that, a docker container called `greatspn`, with GreatSPN, will be accessible via SSH on `localhost`, on port `2222`, using the user `user` and the password `password`.
+See https://github.com/abelgomez/greatspn.docker for more details.
+
+**Hint:** use `docker ps` to check which docker containers are running, and `docker stop greatspn` to stop the docker container created above.
+The `greatspn` container will be automatically deleted after stopping it (as specified by the `--rm`parameter).
+Keep in mind that, although the container will be deleted, the downloaded image will remain in you local cache if it is not explicitly deleted.
+
+
 
