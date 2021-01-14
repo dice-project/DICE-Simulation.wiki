@@ -1,1 +1,1 @@
-[Grupo de I+D en Computación Distribuida - DisCo](https://webdiis.unizar.es/DISCO/) | [Universidad de Zaragoza](https://unizar.es)
+[ [Grupo de I+D en Computación Distribuida - DisCo](https://webdiis.unizar.es/DISCO/) | [Universidad de Zaragoza](https://unizar.es) ]
