@@ -1,6 +1,6 @@
 ## Eclipse and Java Runtime
 
-The DICE Simulation Tool extends the Eclipse platform to provide its IDE. Please check the 
+The DICE Simulation Tool extends the Eclipse platform to provide its IDE. Please check the [compatibility between Eclipse and Java versions, and the DICE Simulation Tools](Compatibility-between-Eclipse-versions-and-the-DICE-Simulation-Tools).
 
 ## GreatSPN
 
