@@ -23,5 +23,5 @@ See https://github.com/abelgomez/greatspn.docker for more details about the avai
 **REMEMBER: use `docker ps` to check which docker containers are running, and `docker stop greatspn` to stop the docker container created above.**
 
 The `greatspn` container will be automatically deleted after stopping it (as specified by the `--rm`parameter).
-**Keep in mind that, although the container will be deleted, the downloaded image will remain in you local cache (unless explicitly deleted). Thus, subsequent container will be launched almost instantly.**
+**Keep in mind that, although the container will be deleted, the downloaded image will remain in you local cache unless explicitly deleted. Thus, subsequent containers will be launched almost instantly.**
 
