@@ -12,7 +12,7 @@ Quantitative Analysis of Apache Storm Applications: The NewsAsset Case Study. In
 * Abel Gómez, José Merseguer. Una herramienta para evaluar el rendimiento de aplicaciones intensivas en datos: Actas de las XXI Jornadas de Ingeniería del Software y Bases de Datos (JISBD 2016), SISTEDES, Salamanca, Spain (2016). Only in Spanish. http://hdl.handle.net/11705/JISBD/2016/026.
 
 
-## DICE IDE Releases
+## DICE IDE Releases and Documentation
 
 The DICE IDE included past versions of the DICE Simulation Tools. Specifically:
 
