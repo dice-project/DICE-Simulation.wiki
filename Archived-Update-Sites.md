@@ -1,5 +1,6 @@
-The following is a list of the archived update sites af all current and previously released versions of the DICE Simulation Tool:
+The following is a list of the archived update sites of all current and previously released versions of the DICE Simulation Tool:
 
+* https://dice-project.github.io/DICE-Simulation/updates/0.7.2
 * https://dice-project.github.io/DICE-Simulation/updates/0.7.1
 * https://dice-project.github.io/DICE-Simulation/updates/0.7.0
 * https://dice-project.github.io/DICE-Simulation/updates/0.6.5
