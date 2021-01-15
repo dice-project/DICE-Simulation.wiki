@@ -21,6 +21,6 @@ The following is a list of the archived update sites af all current and previous
 * https://dice-project.github.io/DICE-Simulation/updates/0.1
 
 **IMPORTANT NOTES:**
-* `0.x.x` versions are pre-releases, and may have breaking changes between versions and may be incomplete.
-* **We do not recommend using these old versions unless you know what you do.**
+* `0.x.x` versions are pre-releases, may have breaking changes between versions, and may be incomplete.
+* **We do not recommend using old versions unless you know what you do.**
 
