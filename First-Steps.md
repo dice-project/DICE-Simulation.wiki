@@ -14,8 +14,9 @@ Once you set the workspace and click on *Launch*, the splash screen will show a 
 
 ### Configure GreatSPN SSH Connection
 
-As aforementioned in initial section of this wiki, the DICE Simulation Tool uses GreatSPN as its simulation backend, which must be installed in a Linux computer which can be accessed via SSH.
-The ***Configure GreatSPN SSH Connection*** shortcut will show us a preferences page where we will be able to introduce the SSH connection data.
+As aforementioned in initial sections of this wiki, the DICE Simulation Tool uses GreatSPN as its simulation backend.
+GreatSPN must be installed in a Linux computer accessible via SSH.
+The ***Configure GreatSPN SSH Connection*** shortcut will show us a preference page where we will be able to introduce the SSH connection data.
 
 Assuming that GreatSPN is available in a docker container as explained in the  [Prerequisites](Prerequisites) section, we will only have to specify the *Host* (i.e. `localhost`), the *Port* (`2222`), the *User name* (`user`), and the *Password* (`password`).
 If you are using a different host, or a different authentication method (for example, a SSH key) you only need to specify the connection data accordingly.
