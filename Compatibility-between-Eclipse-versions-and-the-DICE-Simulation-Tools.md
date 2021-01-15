@@ -1,5 +1,7 @@
 Next we summarize the base platforms that have been used to develop the different versions of the DICE Simulation Tools, and as a consequence, are tested to work.
 
+In general, older versions of the DICE Simulation Tool should work in newer Eclipse versions. Nevertheless, these setups are unsupported.
+
 DICE Simulation Tool version | Eclipse version name                                                                         | Eclipse version number | Minimum Java Version | Supported platforms                             |
 :---------------------------:|:--------------------------------------------------------------------------------------------:|:----------------------:|:--------------------:|:-----------------------------------------------:|
 v0.7.x                       | [Eclipse 2020-12](https://archive.eclipse.org/eclipse/downloads/drops4/R-4.18-202012021800/) | 4.18                   | Java 11              | Windows, Linux, MacOS X (64 bits only)          |
