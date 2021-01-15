@@ -1,4 +1,4 @@
-Updates of the DICE Simulation Tool can be installed installed as usual in Eclipse.
+Updates of the DICE Simulation Tool can be installed as usual in Eclipse.
 You can use either using the `Help -> Check for Updates` or the using the `Help -> Install New Software...` menus.
 Keep in mind that if you installed a specific version, you'll stick to that specific version until you explicitly install a later version or until you register the update site for the `latest` build manually.
 
