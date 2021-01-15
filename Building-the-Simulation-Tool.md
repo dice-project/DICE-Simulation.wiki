@@ -14,7 +14,7 @@ mvn clean verify
 
 The build process also includes tests. Some of them, however, require a running GreatSPN instance. **Tests requiring GreatSPN are disabled by default.**
 
-As in the case of running the DICE Simulation Tool, you can use our Docker image to run the tests requiring GreatSPN.
+As in the case of running the DICE Simulation Tool, [you can use our Docker image to run the tests requiring GreatSPN](Prerequisites#greatspn).
 In such a case, first launch the GreatSPN instance, and then explicitly ask for the execution of the integration tests by running:
 
 ```
