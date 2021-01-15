@@ -1,5 +1,5 @@
 ## v0.7.1 - Minor alpha release
-* Minor release with no changes w.r.t. 0.7.1. Released only with the purpose of testing the update capabilites.
+* Minor release with no changes w.r.t. 0.7.0. Released only with the purpose of testing the update capabilities.
 
 ## v0.7.0 - Major alpha release
 * Migrate to latest Eclipse version (2020-12) and increase required version numbers
