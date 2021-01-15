@@ -10,7 +10,7 @@ cd DICE-Simulation
 mvn clean verify
 ```
 
-Once the compilation has finished, a readily usable Update Site will be generated in the `releng/update/target/repository` subdirectory.
+Once the compilation has finished, a readily usable update site will be generated in the `releng/update/target/repository` subdirectory.
 
 ## Tests
 
