@@ -9,6 +9,7 @@
 
 * [First Steps: Setting up the environment](First-Steps)
 * [Getting Started: An illustrative example](Getting-Started)
+* [Installing Updates and Simulation Utilities](Installing-Updates-And-Utils)
 
 ## Developer resources
 

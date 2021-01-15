@@ -10,11 +10,11 @@ You have several alternative ways of using the Eclipse installer to install the 
 
 First, download the [Eclipse installer](https://www.eclipse.org/downloads/packages/installer) and execute it. Then:
 
-* **If your OS supports drag & drop of links from your browser (e.g., Windows)**, you can simply drag any of the setup links below (depending on the version you want to install) and drop it over the title area of the installer.
+* **If your OS supports drag & drop of links from your browser (e.g., Windows)**, you can simply drag any of the [setup links below](Installation#setup-links) (depending on the version you want to install) and drop it over the title area of the installer.
 
   ![Install using drag & drop](img/install-drag-and-drop.gif)
 
-* **If your OS does not support drag & drop,** simply copy any of the setup links below. While the link is in the clipboard, open the side menu of the installer (the three horizontal lines on the top right corner, or `CTRL + M` / `COMMAND + M`), and select the option *APPLY CONFIGURATION*.
+* **If your OS does not support drag & drop,** simply copy any of the [setup links below](Installation#setup-links). While the link is in the clipboard, open the side menu of the installer (the three horizontal lines on the top right corner, or `CTRL + M` / `COMMAND + M`), and select the option *APPLY CONFIGURATION*.
 
   ![Install using copy & paste](img/install-copy-and-paste.gif)
 
