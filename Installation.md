@@ -32,6 +32,6 @@ Once you already have a permanent installer in your system, you can simply open 
 
 ## Option B: Installing on top of an existing Eclipse installation
 
-In the running Eclipse instance, go to `Help -> Install New Software...` and use http://dice-project.github.io/DICE-Simulation/updates as the URL for the update site to install the latest versions.
+In the running Eclipse instance, go to `Help -> Install New Software...` and use https://dice-project.github.io/DICE-Simulation/updates as the URL for the update site to install the latest versions.
 
 To install older versions, please check the list of [Archived Update Sites](Archived-Update-Sites) and the [compatibility between Eclipse and the DICE Simulation Tool versions](Compatibility-between-Eclipse-versions-and-the-DICE-Simulation-Tools).
