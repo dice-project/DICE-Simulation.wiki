@@ -54,5 +54,5 @@ Finally, other complementary functionalities of the tool for the end users are:
 
 ## Additional resources
 
-* [Publications, References and Links](Links-and-References)
+* [Publications, References and Links](Publications-and-Additional-Resources)
 * [Changelog](Changelog)
