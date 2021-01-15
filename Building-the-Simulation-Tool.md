@@ -10,6 +10,8 @@ cd DICE-Simulation
 mvn clean verify
 ```
 
+Once the compilation has finished, a readily usable Update Site will be generated in the `releng/update/target/repository` subdirectory.
+
 ## Tests
 
 The build process also includes tests. Some of them, however, require a running GreatSPN instance. **Tests requiring GreatSPN are disabled by default.**
