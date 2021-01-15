@@ -8,7 +8,7 @@ Then, first you'll be presented the Eclipse splash window, and then, you'll be a
 
 ![Select workspace](img/set-workspace.png)
 
-Once you set the workspace and click on *Launch*, the splash screen will show a progress bar, and finally, the welcome screen will be shown with to shortcuts to start with the DICE Simulation Tool: ***Configure GreatSPN SSH Connection*** and ***DICE Simulation Examples***.
+Once you set the workspace and click on *Launch*, the splash screen will show a progress bar, and finally, the welcome screen will be shown with two shortcuts to start working with the DICE Simulation Tool: ***Configure GreatSPN SSH Connection*** and ***DICE Simulation Examples***.
 
 ![Initial setup](img/initial-setup.gif)
 
