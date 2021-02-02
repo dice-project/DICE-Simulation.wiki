@@ -55,14 +55,42 @@ retrieved from the UML model profiled with MARTE:
 
 <img src="https://github.com/dice-project/DICE-Simulation/raw/master/doc/images/screenshots/0006.png" width="800">
 
-Note that, depending on the annotations defined in the UML model, the `Model` configuration can be partially filled or complete. In the running example, it is complete and a simulation experiment can be run without any changes.
+Note that, depending on the annotations defined in the UML model, the `Model` configuration can be partially filled or complete. 
+In the running example it is complete and a simulation experiment can be run without any changes.
 
-#FIN QUI
-As it can be seen in the previous image, the `launch configuration` is initialized with the input model. This model is analysed searching for variables that need to be initialized. The table shown at the bottom of that figure is then used to customize the variables' values.
+The figure above shows the `Main` tab of the `Model`configuration where it is possible to select:
+* The `Model to Analyse`, i.e., a UML model annotated with MARTE, by browsing in the worksapce
+* The `Active scenario`, by selecting the possible `GaScenario` in the model (the running example includes one one)
+* The `NFP to calculate`, i.e., the type of analysis: `Performance` or `Reliability`
 
-![A `Simulation -- launch configuration` ready to be executed](https://github.com/dice-project/DICE-Simulation/raw/master/doc/images/screenshots/0010.png)
+Moreover, the tables shown at the bottom of the `Main` tab can be used to customize the values assigned to the input parameters 
+specified in the UML model.
 
-In the previus picture, we show a `launch configuration` ready to be executed. In this case, all the intermediate files will be saved in the workspace. This is, however, only an option since all the intermediate transformation steps are executed in a transparent way. Once the user clicks on the `Run` button, the simulation starts.
+The `Filters` tab of the `Model` configuration is shown in the following figure:
+
+<img src="https://github.com/dice-project/DICE-Simulation/raw/master/doc/images/screenshots/0007.png" width="800">
+
+It includes two panels:
+* The `Measure` panel, where it is possible to select/deselect the metrics to be estimated during the simulation experiment: 
+such metrics, like the input parameters, are retrieved from the UML model annotated with MARTE.
+* The `Sensitivity analysis` panel, where it is possible to select/deselect the input parameter configurations.
+Observe that the tool generates all the possible parameter configurations from the range of values assigned to the input parameters
+in the `Main` tab.
+
+The `Parameters` tab of the `Model` configuration is shown in the following figure:
+
+<img src="https://github.com/dice-project/DICE-Simulation/raw/master/doc/images/screenshots/0008.png" width="800">
+
+It include the simulation parameters of the GreatSPN simulator.
+In particular, the following are relevant for controlling the duration of a simulation run:
+* `Maximum simulation execution time`, a simulation run lasts at most the time value set to this parameter
+* `Confidence level`, the level of the confidence intervals computed for the metrics of the performance model
+* `Accuracy`, the accuracy of the estimated metrics of the performance model. It is expressed as percentage and it is an integer number
+(lower the value, higher is the accuracy).  
+ 
+### Running a simulation experiment
+
+A simulation experiment is run by clicking the `Run` button in the `Model`configuration window.
 
 The simulation can be tracked and controlled using the `Debug` perspective as shown in the next figure. In the figure, two key `views` can be identified: the `Debug` view and the `Console` view. The former shows information about the `Simulation process` (identifier, state, exit value, etc.); while the latter shows the messages that the simulation process dumps into the standard out and the standard error streams. In the case of `GreatSPN`, these messages allow to monitor the accuracy achieved by the running process and the number of simulation steps that have been already performed. If an error happens during the process of simulation, it will be notified in the `Console` view.
 
