@@ -124,22 +124,43 @@ As the next image shows, all the simulation runs terminated correctly (`exit val
 
 
 ### Simulation results
+The results of a simulation experiment are reported both in textual and graphical formats.
 
 #### Performance metrics of a simulation run
+From the `Invocation Registry` view it is possible to see the estimated performance metrics by right clicking on a particular simulation run
+and selecting from the contextual menu the `Open Simulation Result` option, as shown in the following figure:
 
 <img src="https://github.com/dice-project/DICE-Simulation/raw/master/doc/images/screenshots/0012.png">
 
+A new view, labeled with the id of the simulation run, pops up above the `Invocation view` as shown in the following figure:
+
 <img src="https://github.com/dice-project/DICE-Simulation/raw/master/doc/images/screenshots/0013.png">
 
-#### Performance curves of the simulation experiment
+For each performance metric, selected in the `Filters` tab of the `Model` configuraton window, the estimated mean value is shown.
 
+ 
+#### Performance curves of the simulation experiment
+When a simulation experiments consists of a set of simulation runs, then it is possible to generate 2D plots showing the trends
+of the estimated performance metrics against an input parameter, in the range of values set during the configuration step.
+
+To generate the 2D plots, we consider again the `Invocation Registry` view and right click on the simulation experiment as shown
+in the following figure:
 
 <img src="https://github.com/dice-project/DICE-Simulation/raw/master/doc/images/screenshots/0015.png">
 
-<img src="https://github.com/dice-project/DICE-Simulation/raw/master/doc/images/screenshots/0016.png" width="300">
+The contextual menu shows the `Plot Results...` options that launches a wizard for the plot generation.
+The following three figures shows the windows that pop ups in the wizard:
 
-<img src="https://github.com/dice-project/DICE-Simulation/raw/master/doc/images/screenshots/0017.png" width="300">
 
-<img src="https://github.com/dice-project/DICE-Simulation/raw/master/doc/images/screenshots/0018.png" width="300">
+<img src="https://github.com/dice-project/DICE-Simulation/raw/master/doc/images/screenshots/0016.png" width="200">
+
+
+<img src="https://github.com/dice-project/DICE-Simulation/raw/master/doc/images/screenshots/0017.png" width="200">
+
+
+<img src="https://github.com/dice-project/DICE-Simulation/raw/master/doc/images/screenshots/0018.png" width="200">
+
+When the three steps are completed the plot file (`data.plot`) is saved in the project and a new view pops-up with the 2D plots.
+The figure below, shows the 2D plot of the utilization metric vs/ the arrival rate.
 
 <img src="https://github.com/dice-project/DICE-Simulation/raw/master/doc/images/screenshots/0019.png">
