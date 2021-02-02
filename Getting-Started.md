@@ -34,12 +34,14 @@ As already seen in the previous figures, we can specify model input parameters (
 
 
 ## Performance analysis 
-A SSH connection to the simulation server must be provided before launching the simulation. The simulation server hosts the GreatSPN tool, which is in charge of computing the performance metrics selected by the user. The SSH connection is configured in Eclipse - Window - Simulation Tools - SSH connection. 
+A SSH connection to the simulation server must be provided before launching the simulation. The simulation server hosts the GreatSPN tool, which is in charge of computing the performance metrics selected by the user. The SSH connection is configured in Eclipse - Preferences - Simulation Tools - SSH connection. 
 
 ### Simulation configuration
-Next, we show the drop-down button that is used to open the `Launch Configurations...` window, in which the `Simulator GUI` has been integrated.
+The first step to be carried out is to set the configuration for the simulation experiments.
+Therefore, we need to open the  `Run Configurations...` window for this purpose either by clicking the `clock` button (red marked in the figure below) or by selecting the `Run as -> Run Configurations...` option from the contextual
+menu associated to the UML model (`Project Explorer` view).
 
-![Open the `Run Configurations\ldots} window](https://github.com/dice-project/DICE-Simulation/raw/master/doc/images/screenshots/0005.png)
+![Open the `Run Configurations\ldots} window](https://github.com/dice-project/DICE-Simulation/raw/master/doc/images/screenshots/0004.png)
 
 
 First, we show how a new `launch configuration` -- which controls a `Simulation process` -- is created from scratch, while the second figure shows what the `Simulator GUI (Configurator module)` looks like.
