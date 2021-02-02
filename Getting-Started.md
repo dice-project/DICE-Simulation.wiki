@@ -38,27 +38,26 @@ A SSH connection to the simulation server must be provided before launching the 
 
 ### Simulation configuration
 The first step to be carried out is to set the configuration for the simulation experiments.
-Therefore, we need to open the  `Run Configurations...` window  either by clicking the `clock` button (red marked in the figure below) or by selecting the `Run as -> Run Configurations...` option from the contextual
-menu associated to the UML model (`Project Explorer` view).
+Therefore, we need to open the  `Run Configurations...` window  either
+by selecting the `Run as -> Run Configurations...` option from the contextual menu associated to the UML model (`Project Explorer` view)
+or by clicking the `clock` button (red marked in the figure below).
 
 <img src="https://github.com/dice-project/DICE-Simulation/raw/master/doc/images/screenshots/0004.png" width="500">
 
-First, we show how a new `launch configuration` -- which controls a `Simulation process` -- is created from scratch, while the second figure shows what the `Simulator GUI (Configurator module)` looks like.
+#### Selecting the `Run as -> Run Configurations...` option
+In this case we can create a new `DICE Simulation` configuration from scratch from the `Run Configuration...` windows:
 
-![Create a new `Simulation -- launch configuration}](https://github.com/dice-project/DICE-Simulation/raw/master/doc/images/screenshots/0006.png)
+<img src="https://github.com/dice-project/DICE-Simulation/raw/master/doc/images/screenshots/0005.png" width="800">
 
+#### Clicking the  the `clock` button option
+In this case a `DICE Simulation` configuration is created (called `Model`) that is filled with the information
+retrieved from the UML model profiled with MARTE:
 
-![The `Run Configurations` window showing the `Simulator GUI (Configurator module)`](https://github.com/dice-project/DICE-Simulation/raw/master/doc/images/screenshots/0008.png)
+<img src="https://github.com/dice-project/DICE-Simulation/raw/master/doc/images/screenshots/0006.png" width="800">
 
+Note that, depending on the annotations defined in the UML model, the `Model` configuration can be partially filled or complete. In the running example, it is complete and a simulation experiment can be run without any changes.
 
-It is possible to directly create a new `launch configuration` from an existing model using the contextual menu shown in the following figure.
-
-![Create a new `Simulation -- launch configuration` from a workspace model](https://github.com/dice-project/DICE-Simulation/raw/master/doc/images/screenshots/0004.png)
-
-The pre-configured launch configuration that is created is shown in the next figure. It includes the information of the model that will be analysed.
-
-![A newly created `Simulation -- launch configuration` with the initial values](https://github.com/dice-project/DICE-Simulation/raw/master/doc/images/screenshots/0009.png)
-
+#FIN QUI
 As it can be seen in the previous image, the `launch configuration` is initialized with the input model. This model is analysed searching for variables that need to be initialized. The table shown at the bottom of that figure is then used to customize the variables' values.
 
 ![A `Simulation -- launch configuration` ready to be executed](https://github.com/dice-project/DICE-Simulation/raw/master/doc/images/screenshots/0010.png)
