@@ -81,7 +81,7 @@ The `Parameters` tab of the `Model` configuration is shown in the following figu
 
 <img src="https://github.com/dice-project/DICE-Simulation/raw/master/doc/images/screenshots/0008.png" width="800">
 
-It include the simulation parameters of the GreatSPN simulator.
+It includes the simulation parameters of the GreatSPN simulator.
 In particular, the following are relevant for controlling the duration of a simulation run:
 * `Maximum simulation execution time`, a simulation run lasts at most the time value set to this parameter
 * `Confidence level`, the level of the confidence intervals computed for the metrics of the performance model
