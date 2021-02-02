@@ -152,13 +152,13 @@ The contextual menu shows the `Plot Results...` options that launches a wizard f
 The following three figures shows the windows that pop ups in the wizard:
 
 
-<img src="https://github.com/dice-project/DICE-Simulation/raw/master/doc/images/screenshots/0016.png" width="200">
+<img src="https://github.com/dice-project/DICE-Simulation/raw/master/doc/images/screenshots/0016.png" width="250">
 
 
-<img src="https://github.com/dice-project/DICE-Simulation/raw/master/doc/images/screenshots/0017.png" width="200">
+<img src="https://github.com/dice-project/DICE-Simulation/raw/master/doc/images/screenshots/0017.png" width="250">
 
 
-<img src="https://github.com/dice-project/DICE-Simulation/raw/master/doc/images/screenshots/0018.png" width="200">
+<img src="https://github.com/dice-project/DICE-Simulation/raw/master/doc/images/screenshots/0018.png" width="250">
 
 When the three steps are completed the plot file (`data.plot`) is saved in the project and a new view pops-up with the 2D plots.
 The figure below, shows the 2D plot of the utilization metric vs/ the arrival rate.
