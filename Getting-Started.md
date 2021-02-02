@@ -1,18 +1,43 @@
 This section shows what the Simulation Tool looks like from the users' point of view, and provides a quick description on how to use it in combination with GreatSPN.
+
+##  UML Modelling
 First, it is worth to recall that the modeling phase is done using Papyrus. Since there exists extensive documentation on how to use this tool to create profiled UML models, we will not provide details on the usage of this specific tool.
-Next figure shows a general view of the Papyrus modeling perspective. On the left of the figure, the different explorers (`Project Explorer`, `Model Explorer` and `Outline`) are shown. The rest of the figure shows the `Model Editor` and the `Properties` view.
+Next figure shows a general view of the Papyrus modeling perspective. 
+On the left of the figure, the different explorers (`Project Explorer`, `Model Explorer` and `Outline`) are shown. 
+The rest of the figure shows the `Model Editor` and the `Properties` view.
+The model itself is depicted in the canvas of the `Model Editor`. 
 
 ![General view of the `Papyrus` modeling perspective in Eclipse/DICE-IDE](https://github.com/dice-project/DICE-Simulation/raw/master/doc/images/screenshots/0000.png)
 
-The model itself is depicted in the canvas of the `Model Editor`. Profiles, stereotypes and tagged values are defined using the `Properties` view.
-The following images show in the `Properties` view some tagged values (of the `GaStep` MARTE stereotype) that are applied to some model elements. Specifically, the first figure shows the `host demand` tagged value of the `M1` element (defined as `(value=0.5, unit=s, statQ=mean, source=assm)`), while the second one shows the `prob` tagged value of the control flow between `M2` and `R3` (`(value=$p1 ce=assm)`). `Tagged values` are specified in Papyrus-MARTE using the so-called `Value Specification Modeling` language. As it can be seen, a variable (`$p1`) has been used for the latter (we will explain more on variables later on this section). 
+###  MARTE Profiling
+Profiles, stereotypes and tagged values are defined using the `Properties` view (`Profile`tab).
+The following images show in the `Properties` view some tagged values that are applied to some model elements. Specifically:
 
-![`Host demand` tagged value of the `M1` element, prototyped as `GaStep` from `MARTE}](https://github.com/dice-project/DICE-Simulation/raw/master/doc/images/screenshots/0002.png)
+* The first figure shows the `inserDB` element, stereotyped as `GaStep`, and its `host demand` tagged value. The latter defined as `(expr=$timeAdd,unit=ms,statQ=mean,source=est)`, where `$timeAdd` is an input parameter representing a `mean` time duration in milliseconds `ms`.
+
+![`Host demand` tagged value of the `insertDB` element, stereotyped as `GaStep`](https://github.com/dice-project/DICE-Simulation/raw/master/doc/images/screenshots/0001.png)
+
+* The second figure shows the the selected control flow, stereotyped as `GaStep`, and its `prob` tagged value. The latter is defined as `(expr=1-$probActLoop)`, where `$probActLoop` is an input parameter.
+  
+![`Prob` tagged value of  the selected control flow, stereotyped as `GaStep`](https://github.com/dice-project/DICE-Simulation/raw/master/doc/images/screenshots/0002.png)
+
+ 
+* The third figure shows  the `start` element (the initial node), stereotyped as `GaWorkloadEvent`, and its `pattern` tagged value.
+The latter is defined as `open=(arrivalRate=(expr=$arrRate,unit=Hz,statQ=mean,source=est))`, that is an open workload characterized by
+a `mean` arrival rate input parameter (`$arrRate`), where the rate unit is `Hz`. 
+
+![`Pattern` tagged value of the `start` node, stereotyped as `GaWorkloadEvent`](https://github.com/dice-project/DICE-Simulation/raw/master/doc/images/screenshots/0003.png)
 
 
-![`Prob` tagged value of the control flow between `M2` and `R3`, prototyped as `GaStep` from `MARTE`](https://github.com/dice-project/DICE-Simulation/raw/master/doc/images/screenshots/0003.png)
+Tagged values are specified in Papyrus-MARTE using the so-called _Value Specification Language_. 
+As already seen in the previous figures, we can specify model input parameters (`$timeAdd`, `$probActLoop` and `$arrRate`) that will be set to actual values in the simulation configuration step (next section).
 
-A SSH connection to the simulation server must be provided before launching the simulation. The simulation server hosts the GreatSPN tool, which is in charge of computing the performance metrics selected by the user. The SSH connection is configured in Eclipse - Window - Simulation Tools - SSH connection. Next, we show the drop-down button that is used to open the `Launch Configurations...` window, in which the `Simulator GUI` has been integrated.
+
+## Performance analysis 
+A SSH connection to the simulation server must be provided before launching the simulation. The simulation server hosts the GreatSPN tool, which is in charge of computing the performance metrics selected by the user. The SSH connection is configured in Eclipse - Window - Simulation Tools - SSH connection. 
+
+### Simulation configuration
+Next, we show the drop-down button that is used to open the `Launch Configurations...` window, in which the `Simulator GUI` has been integrated.
 
 ![Open the `Run Configurations\ldots} window](https://github.com/dice-project/DICE-Simulation/raw/master/doc/images/screenshots/0005.png)
 
