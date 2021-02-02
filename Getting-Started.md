@@ -38,11 +38,10 @@ A SSH connection to the simulation server must be provided before launching the 
 
 ### Simulation configuration
 The first step to be carried out is to set the configuration for the simulation experiments.
-Therefore, we need to open the  `Run Configurations...` window for this purpose either by clicking the `clock` button (red marked in the figure below) or by selecting the `Run as -> Run Configurations...` option from the contextual
+Therefore, we need to open the  `Run Configurations...` window  either by clicking the `clock` button (red marked in the figure below) or by selecting the `Run as -> Run Configurations...` option from the contextual
 menu associated to the UML model (`Project Explorer` view).
 
-![Open the `Run Configurations\ldots} window](https://github.com/dice-project/DICE-Simulation/raw/master/doc/images/screenshots/0004.png)
-
+<img src="https://github.com/dice-project/DICE-Simulation/raw/master/doc/images/screenshots/0004.png" width="500">
 
 First, we show how a new `launch configuration` -- which controls a `Simulation process` -- is created from scratch, while the second figure shows what the `Simulator GUI (Configurator module)` looks like.
 
