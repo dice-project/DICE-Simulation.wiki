@@ -123,3 +123,23 @@ As the next image shows, all the simulation runs terminated correctly (`exit val
 <img src="https://github.com/dice-project/DICE-Simulation/raw/master/doc/images/screenshots/0011.png">
 
 
+### Simulation results
+
+#### Performance metrics of a simulation run
+
+<img src="https://github.com/dice-project/DICE-Simulation/raw/master/doc/images/screenshots/0012.png">
+
+<img src="https://github.com/dice-project/DICE-Simulation/raw/master/doc/images/screenshots/0013.png">
+
+#### Performance curves of the simulation experiment
+
+
+<img src="https://github.com/dice-project/DICE-Simulation/raw/master/doc/images/screenshots/0015.png">
+
+<img src="https://github.com/dice-project/DICE-Simulation/raw/master/doc/images/screenshots/0016.png" width="400">
+
+<img src="https://github.com/dice-project/DICE-Simulation/raw/master/doc/images/screenshots/0017.png" width="400">
+
+<img src="https://github.com/dice-project/DICE-Simulation/raw/master/doc/images/screenshots/0018.png" width="400">
+
+<img src="https://github.com/dice-project/DICE-Simulation/raw/master/doc/images/screenshots/0019.png">
