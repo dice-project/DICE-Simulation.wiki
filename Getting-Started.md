@@ -81,13 +81,18 @@ The `Parameters` tab of the `Model` configuration is shown in the following figu
 
 <img src="https://github.com/dice-project/DICE-Simulation/raw/master/doc/images/screenshots/0008.png" width="800">
 
-It includes the simulation parameters of the [GreatSPN simulator](https://github.com/greatspn/SOURCES).
+It includes `General` and `Simulation parameters` of the [GreatSPN simulator](https://github.com/greatspn/SOURCES).
 In particular, the following are relevant for controlling the duration of a simulation run:
 * `Maximum simulation execution time`, a simulation run lasts at most the time value set to this parameter
 * `Confidence level`, the level of the confidence intervals computed for the metrics of the performance model
 * `Accuracy`, the accuracy of the estimated metrics of the performance model. It is expressed as percentage and it is an integer number
 (lower the value, higher is the accuracy).  
- 
+
+This tab also shows the path of the GreatSPN simulator executable in the simulation server (`WNSIM File Path`).
+
+Remember to save the changes in a tab of the `Model` configuration windows by clicking the `Apply` button before launching a simulation
+experiment (`Run` button).
+
 ### Running a simulation experiment
 
 A simulation experiment is run by clicking the `Run` button in the `Model`configuration window.
