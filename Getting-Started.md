@@ -91,16 +91,25 @@ In particular, the following are relevant for controlling the duration of a simu
 This tab also shows the path of the GreatSPN simulator executable in the simulation server (`WNSIM File Path`).
 
 Remember to save the changes in a tab of the `Model` configuration windows by clicking the `Apply` button before launching a simulation
-experiment (`Run` button).
+experiment.
 
 ### Running a simulation experiment
 
-A simulation experiment is run by clicking the `Run` button in the `Model`configuration window.
+A simulation experiment is run by clicking the `Run` button in the `Model`configuration window and it consists of as many simulation runs as the number of configurations selected in the  `Filters` tab.
+In the running example, a simulation experiments consists of 10 simulation runs.
 
-The simulation can be tracked and controlled using the `Debug` perspective as shown in the next figure. In the figure, two key `views` can be identified: the `Debug` view and the `Console` view. The former shows information about the `Simulation process` (identifier, state, exit value, etc.); while the latter shows the messages that the simulation process dumps into the standard out and the standard error streams. In the case of `GreatSPN`, these messages allow to monitor the accuracy achieved by the running process and the number of simulation steps that have been already performed. If an error happens during the process of simulation, it will be notified in the `Console` view.
+The simulation can be monitored using the `DICE Simulation` perspective that can be set by clicking the `clock` button (red marked in
+the figure below):
+
+<img src="https://github.com/dice-project/DICE-Simulation/raw/master/doc/images/screenshots/0009.png">
+
+The following figure, shows the `DICE Simulation` perspective while the simulation experiment is running.
 
 
-![Running a simulation in the `Debug` perspective](https://github.com/dice-project/DICE-Simulation/raw/master/doc/images/screenshots/0017.png)
+<img src="https://github.com/dice-project/DICE-Simulation/raw/master/doc/images/screenshots/0010.png">
+
+In the figure, two key `views` can be identified: the `Debug` view and the `Console` view. The former shows information about the `Simulation process` (identifier, state, exit value, etc.); while the latter shows the messages that the simulation process dumps into the standard out and the standard error streams. In the case of `GreatSPN`, these messages allow to monitor the accuracy achieved by the running process and the number of simulation steps that have been already performed. If an error happens during the process of simulation, it will be notified in the `Console` view.
+
 
 As the following image shows, it is also possible to stop the simulation process at any moment by using the `Stop` button of the GUI.
 
