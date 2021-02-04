@@ -118,7 +118,8 @@ In the `DICE Simulation` perspective it is also possible to stop the simulation 
 (red marked in the figure).
 When the simulation finishes, the user can still access to the simulation console and the simulation process information (until he/she cleans the `Console` view using the corresponding button ![Detail of the stop button, which force terminates a simulation](https://github.com/dice-project/DICE-Simulation/raw/master/doc/images/screenshots/0014.png)).
 
-As the next image shows, all the simulation runs terminated correctly (`exit value 0`) but second-last one that terminated with `exit value -10`, meaning that the simulation run reached the maximum simulation execution time set in the `Parameters` tab of the `Model`configuration window.
+As the next image shows, all the simulation runs terminated correctly (`exit value 0`) but second-last one that terminated with `exit value -10`, meaning that the simulation run reached the maximum simulation execution time without achieving the accuracy for all the estimated metrics in the performance model (remember that the maximum simulation execution time and the accuracy are two parameters set in the `Parameters` tab of the `Model`configuration window).
+Therefore, the simulation results are not saved for such run.
 
 <img src="https://github.com/dice-project/DICE-Simulation/raw/master/doc/images/screenshots/0011.png">
 
@@ -162,5 +163,7 @@ The following three figures shows the windows that pop ups in the wizard:
 
 When the three steps are completed the plot file (`data.plot`) is saved in the project and a new view pops-up with the 2D plots.
 The figure below, shows the 2D plot of the utilization metric vs/ the arrival rate.
+The system is clearly not stable for arrival rates greater than 0.14 Hz, this is a reason for the possible long simulation runs that may occur for such parameter configurations.
 
 <img src="https://github.com/dice-project/DICE-Simulation/raw/master/doc/images/screenshots/0019.png">
+
