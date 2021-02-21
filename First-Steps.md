@@ -24,9 +24,9 @@ If you are using a different host, or a different authentication method (for exa
 ### DICE Simulation Examples
 
 Once the connection data has been set up, you can directly create an example project with an example model using the ***DICE Simulation Examples*** shortcut.
-That will create a new project in the workspace with the needed files in it.
+That will create a new project in the workspace with the "PosidoniaSimplified" model.
 
-To learn more on the provided examples, see the [*Getting Started: An illustrative example*](Getting-Started) section.
+To learn more on the provided example, see the [*Getting Started: An illustrative example*](Getting-Started) section.
 
 
 
