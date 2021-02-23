@@ -40,11 +40,10 @@ The SSH connection is configured in Eclipse - Preferences - Simulation Tools - S
 The following screenshot resumes the typical preliminary steps to check whether the 
 SSH connection has been properly configured when the GreatSPN docker image is used to run the GreatSPN simulator locally: 
 
-1. A white terminal in the host machine (top right side) that is used to run the docker image;
-2. A blue terminal in the host machine (bottom right side) that is used to check whether the SSH connection properly works.
-3. The `Preferences` view (left side) that can be launched by selecting Eclipse->Preferences... from the Eclipse menu:  
-the user needs to choose the `SSH Connection` option to set the aforementioned parameters. Once the parameters have been set, to save
-the changes push the `Apply` (or the `Apply and Close`) button;
+1. Run the GreatSPN docker image in a terminal of host machine (white terminal, top right side);
+2. Check whether the SSH connection properly works (blue terminal, bottom right side); 
+3. Set the SSH parameters by selecting the Eclipse->Preferences... from the Eclipse menu (`Preferences` view, left side).    
+Once the parameters have been set, to save the changes push the `Apply` (or the `Apply and Close`) button.
 
 ![SSHConnection](https://github.com/dice-project/DICE-Simulation/raw/master/doc/images/screenshots/0020.png)
 
