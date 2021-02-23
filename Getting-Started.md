@@ -42,7 +42,7 @@ SSH connection has been properly configured when the GreatSPN docker image is us
 
 1. Run the GreatSPN docker image in a terminal of host machine (white terminal, top right side);
 2. Check whether the SSH connection properly works (blue terminal, bottom right side); 
-3. Set the SSH parameters by selecting the Eclipse->Preferences... from the Eclipse menu (`Preferences` view, left side).    
+3. Set the `SSH Connection` parameters by selecting the Eclipse->Preferences... from the Eclipse menu (`Preferences` view, left side).    
 Once the parameters have been set, to save the changes push the `Apply` (or the `Apply and Close`) button.
 
 ![SSHConnection](https://github.com/dice-project/DICE-Simulation/raw/master/doc/images/screenshots/0020.png)
