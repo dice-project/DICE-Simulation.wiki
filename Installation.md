@@ -14,7 +14,9 @@ First, download the [Eclipse installer](https://www.eclipse.org/downloads/packag
 
   ![Install using drag & drop](img/install-drag-and-drop.gif)
 
-* **If your OS does not support drag & drop,** simply copy any of the [setup links below](Installation#setup-links). While the link is in the clipboard, open the side menu of the installer (the three horizontal lines on the top right corner, or `CTRL + M` / `COMMAND + M`), and select the option *APPLY CONFIGURATION*.
+* **If your OS does not support drag & drop,** simply copy any of the [setup links below](Installation#setup-links). While the link is in the clipboard, open the side menu of the installer (the three horizontal lines on the top right corner, or `CTRL + M` / `COMMAND + M`), and select the option *APPLY CONFIGURATION*. There is no need of pasting the link.
+
+  **Please note** that the *APPLY CONFIGURATION* menu entry will appear **ONLY** if you copy the [setup link](Installation#setup-links) **BEFORE** opening the side menu.
 
   ![Install using copy & paste](img/install-copy-and-paste.gif)
 
