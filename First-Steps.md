@@ -22,7 +22,7 @@ Assuming that GreatSPN is available in a docker container as explained in the  [
 Assuming that GreatSPN is available in a docker container as explained in the  [Prerequisites](Prerequisites) section, we will only have to specify the *Host* (i.e. `localhost`), the *Port* (`2222`), the *User name* (`user`), and the *Password* (`password`).
 
 The following screenshot shows:
-* The `Preference` view (left side) that can be launched by selecting Eclipse->Preferences... from the Eclipse menu:  
+* The `Preferences` view (left side) that can be launched by selecting Eclipse->Preferences... from the Eclipse menu:  
 the user needs to choose the `SSH Connection` option to set the aforementioned parameters. Once the parameters have been set, to save
 the changes push the `Apply` (or the `Apply and Close`) button;
 * A white terminal in the host machine (top right side) that is used to run the docker image;
@@ -30,7 +30,7 @@ the changes push the `Apply` (or the `Apply and Close`) button;
 
 ![SSHConnection](https://github.com/dice-project/DICE-Simulation/raw/master/doc/images/screenshots/0020.png)
 
-If you are using a different host, or a different authentication method (for example, a SSH key) you only need to specify the connection data accordingly.
+If you are using a different host, or a different authentication method (for example, a SSH key) you only need to specify the connection data accordingly through the `Preferences` view.
 
 ### DICE Simulation Examples
 
