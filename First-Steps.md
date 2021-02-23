@@ -19,6 +19,11 @@ GreatSPN must be installed in a Linux computer accessible via SSH.
 The ***Configure GreatSPN SSH Connection*** shortcut will show us a preference page where we will be able to introduce the SSH connection data.
 
 Assuming that GreatSPN is available in a docker container as explained in the  [Prerequisites](Prerequisites) section, we will only have to specify the *Host* (i.e. `localhost`), the *Port* (`2222`), the *User name* (`user`), and the *Password* (`password`).
+The following screenshot shows
+
+
+![SSHConnection](0020.png)
+
 If you are using a different host, or a different authentication method (for example, a SSH key) you only need to specify the connection data accordingly.
 
 ### DICE Simulation Examples
