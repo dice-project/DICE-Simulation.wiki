@@ -34,7 +34,19 @@ As already seen in the previous figures, we can specify model input parameters (
 
 
 ## Performance analysis 
-A SSH connection to the simulation server must be provided before launching the simulation. The simulation server hosts the GreatSPN tool, which is in charge of computing the performance metrics selected by the user. The SSH connection is configured in Eclipse - Preferences - Simulation Tools - SSH connection. 
+A SSH connection to the simulation server must be provided before launching the simulation. The simulation server hosts the GreatSPN tool, which is in charge of computing the performance metrics selected by the user. 
+The SSH connection is configured in Eclipse - Preferences - Simulation Tools - SSH connection. 
+
+The following screenshot shows the case where the GreatSPN docker image is used and therefore the backend simulator will run locally:
+
+* The `Preferences` view (left side) that can be launched by selecting Eclipse->Preferences... from the Eclipse menu:  
+the user needs to choose the `SSH Connection` option to set the aforementioned parameters. Once the parameters have been set, to save
+the changes push the `Apply` (or the `Apply and Close`) button;
+* A white terminal in the host machine (top right side) that is used to run the docker image;
+* A blue terminal in the host machine (bottom right side) that is used to check whether the SSH connection properly works.
+
+![SSHConnection](https://github.com/dice-project/DICE-Simulation/raw/master/doc/images/screenshots/0020.png)
+
 
 ### Simulation configuration
 The first step to be carried out is to set the configuration for the simulation experiments.
