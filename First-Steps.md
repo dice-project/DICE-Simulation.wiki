@@ -22,7 +22,7 @@ Assuming that GreatSPN is available in a docker container as explained in the  [
 The following screenshot shows
 
 
-![SSHConnection](0020.png)
+![SSHConnection](https://github.com/dice-project/DICE-Simulation/tree/master/doc/images/screenshots/0020.png)
 
 If you are using a different host, or a different authentication method (for example, a SSH key) you only need to specify the connection data accordingly.
 
