@@ -23,9 +23,10 @@ Assuming that GreatSPN is available in a docker container as explained in the  [
 
 The following screenshot shows:
 * The `Preference` view (left side) that can be launched by selecting Eclipse->Preferences... from the Eclipse menu:  
-the user needs to choose the `SSH Connection` option to set the aforementioned parameters;
-* The white terminal (top right side) that is used to run the docker image;
-* The blue terminal (bottom right side) that is used to check whehter the SSH connection properly works.
+the user needs to choose the `SSH Connection` option to set the aforementioned parameters. Once the parameters have been set, to save
+the changes push the `Apply` (or the `Apply and Close`) button;
+* A white terminal in the host machine (top right side) that is used to run the docker image;
+* A blue terminal in the host machine(bottom right side) that is used to check whehter the SSH connection properly works.
 
 ![SSHConnection](https://github.com/dice-project/DICE-Simulation/raw/master/doc/images/screenshots/0020.png)
 
