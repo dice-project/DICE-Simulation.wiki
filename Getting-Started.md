@@ -37,7 +37,8 @@ As already seen in the previous figures, we can specify model input parameters (
 A SSH connection to the simulation server must be provided before launching the simulation. The simulation server hosts the GreatSPN tool, which is in charge of computing the performance metrics selected by the user. 
 The SSH connection is configured in Eclipse - Preferences - Simulation Tools - SSH connection. 
 
-The following screenshot shows the case where the GreatSPN docker image is used and therefore the GreatSPN simulator will run locally:
+The following screenshot resumes the typical preliminary steps to check whether the 
+SSH connection has been properly configured when the GreatSPN docker image is used to run the GreatSPN simulator locally: 
 
 * The `Preferences` view (left side) that can be launched by selecting Eclipse->Preferences... from the Eclipse menu:  
 the user needs to choose the `SSH Connection` option to set the aforementioned parameters. Once the parameters have been set, to save
