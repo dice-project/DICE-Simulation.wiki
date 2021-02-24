@@ -7,7 +7,7 @@ On the left of the figure, the different explorers (`Project Explorer`, `Model E
 The rest of the figure shows the `Model Editor` and the `Properties` view.
 The model itself is depicted in the canvas of the `Model Editor`. 
 
-![General view of the `Papyrus` modeling perspective in Eclipse/DICE-IDE](https://github.com/dice-project/DICE-Simulation/raw/master/doc/images/screenshots/0000.png)
+![General view of the `Papyrus` modeling perspective in Eclipse/DICE-IDE](img/0000.png)
 
 ###  MARTE Profiling
 Profiles, stereotypes and tagged values are defined using the `Properties` view (`Profile`tab).
@@ -15,18 +15,18 @@ The following images show in the `Properties` view some tagged values that are a
 
 * The first figure shows the `inserDB` element, stereotyped as `GaStep`, and its `host demand` tagged value. The latter defined as `(expr=$timeAdd,unit=ms,statQ=mean,source=est)`, where `$timeAdd` is an input parameter representing a `mean` time duration in milliseconds `ms`.
 
-![`Host demand` tagged value of the `insertDB` element, stereotyped as `GaStep`](https://github.com/dice-project/DICE-Simulation/raw/master/doc/images/screenshots/0001.png)
+![`Host demand` tagged value of the `insertDB` element, stereotyped as `GaStep`](img/0001.png)
 
 * The second figure shows the the selected control flow, stereotyped as `GaStep`, and its `prob` tagged value. The latter is defined as `(expr=1-$probActLoop)`, where `$probActLoop` is an input parameter.
   
-![`Prob` tagged value of  the selected control flow, stereotyped as `GaStep`](https://github.com/dice-project/DICE-Simulation/raw/master/doc/images/screenshots/0002.png)
+![`Prob` tagged value of  the selected control flow, stereotyped as `GaStep`](img/0002.png)
 
  
 * The third figure shows  the `start` element (the initial node), stereotyped as `GaWorkloadEvent`, and its `pattern` tagged value.
 The latter is defined as `open=(arrivalRate=(expr=$arrRate,unit=Hz,statQ=mean,source=est))`, that is an open workload characterized by
 a `mean` arrival rate input parameter (`$arrRate`), where the rate unit is `Hz`. 
 
-![`Pattern` tagged value of the `start` node, stereotyped as `GaWorkloadEvent`](https://github.com/dice-project/DICE-Simulation/raw/master/doc/images/screenshots/0003.png)
+![`Pattern` tagged value of the `start` node, stereotyped as `GaWorkloadEvent`](img/0003.png)
 
 
 Tagged values are specified in Papyrus-MARTE using the so-called _Value Specification Language_. 
@@ -34,18 +34,10 @@ As already seen in the previous figures, we can specify model input parameters (
 
 
 ## Performance analysis 
-A SSH connection to the simulation server must be provided before launching the simulation. The simulation server hosts the GreatSPN tool, which is in charge of computing the performance metrics selected by the user. 
+A SSH connection to the simulation server must be provided before launching the simulation
+(see the [Prerequisites page](https://github.com/dice-project/DICE-Simulation/wiki/Prerequisites)). 
+The simulation server hosts the GreatSPN tool, which is in charge of computing the performance metrics selected by the user. 
 The SSH connection is configured in Eclipse - Preferences - Simulation Tools - SSH connection. 
-
-The following screenshot resumes the typical preliminary steps to check whether the 
-SSH connection has been properly configured when the GreatSPN docker image is used to run the GreatSPN simulator locally: 
-
-1. Run the GreatSPN docker image in a terminal of host machine (white terminal, top right side);
-2. Check whether the SSH connection properly works (blue terminal, bottom right side); 
-3. Set the `SSH Connection` parameters by selecting the Eclipse->Preferences... from the Eclipse menu (`Preferences` view, left side).    
-Once the parameters have been set, to save the changes push the `Apply` (or the `Apply and Close`) button.
-
-![SSHConnection](https://github.com/dice-project/DICE-Simulation/raw/master/doc/images/screenshots/0020.png)
 
 
 ### Simulation configuration
@@ -54,18 +46,18 @@ Therefore, we need to open the  `Run Configurations...` window  either
 by selecting the `Run as -> Run Configurations...` option from the contextual menu associated to the UML model (`Project Explorer` view)
 or by clicking the `clock` button (red marked in the figure below).
 
-<img src="https://github.com/dice-project/DICE-Simulation/raw/master/doc/images/screenshots/0004.png" width="500">
+<img src="img/0004.png" width="500">
 
 #### Selecting the `Run as -> Run Configurations...` option
 In this case we can create a new `DICE Simulation` configuration from scratch from the `Run Configuration...` windows:
 
-<img src="https://github.com/dice-project/DICE-Simulation/raw/master/doc/images/screenshots/0005.png" width="800">
+<img src="img/0005.png" width="800">
 
 #### Clicking the  the `clock` button option
 In this case a `DICE Simulation` configuration is created (called `Model`) that is filled with the information
 retrieved from the UML model profiled with MARTE:
 
-<img src="https://github.com/dice-project/DICE-Simulation/raw/master/doc/images/screenshots/0006.png" width="800">
+<img src="img/0006.png" width="800">
 
 Note that, depending on the annotations defined in the UML model, the `Model` configuration can be partially filled or complete. 
 In the running example it is complete and a simulation experiment can be run without any changes.
@@ -80,7 +72,7 @@ specified in the UML model.
 
 The `Filters` tab of the `Model` configuration is shown in the following figure:
 
-<img src="https://github.com/dice-project/DICE-Simulation/raw/master/doc/images/screenshots/0007.png" width="800">
+<img src="img/0007.png" width="800">
 
 It includes two panels:
 * The `Measure` panel, where it is possible to select/deselect the metrics to be estimated during the simulation experiment: 
@@ -91,7 +83,7 @@ in the `Main` tab.
 
 The `Parameters` tab of the `Model` configuration is shown in the following figure:
 
-<img src="https://github.com/dice-project/DICE-Simulation/raw/master/doc/images/screenshots/0008.png" width="800">
+<img src="img/0008.png" width="800">
 
 It includes `General` and `Simulation parameters` of the [GreatSPN simulator](https://github.com/greatspn/SOURCES).
 In particular, the following are relevant for controlling the duration of a simulation run:
@@ -113,12 +105,12 @@ In the running example, a simulation experiments consists of 10 simulation runs.
 The simulation can be monitored using the `DICE Simulation` perspective that can be set by clicking the `clock` button (red marked in
 the figure below):
 
-<img src="https://github.com/dice-project/DICE-Simulation/raw/master/doc/images/screenshots/0009.png">
+<img src="img/0009.png">
 
 
 The following figure, shows the `DICE Simulation` perspective while the simulation experiment is running.
 
-<img src="https://github.com/dice-project/DICE-Simulation/raw/master/doc/images/screenshots/0010.png">
+<img src="img/0010.png">
 
 In the figure, three key views can be identified: 
 * The `Debug` view that shows information about the `Simulation process` (identifier, state, exit value, etc.); 
@@ -128,12 +120,12 @@ In the case of `GreatSPN`, these messages enable to monitor the accuracy achieve
 
 In the `DICE Simulation` perspective it is also possible to stop the simulation process at any moment by using the `Stop` button of the GUI
 (red marked in the figure).
-When the simulation finishes, the user can still access to the simulation console and the simulation process information (until he/she cleans the `Console` view using the corresponding button ![Detail of the stop button, which force terminates a simulation](https://github.com/dice-project/DICE-Simulation/raw/master/doc/images/screenshots/0014.png)).
+When the simulation finishes, the user can still access to the simulation console and the simulation process information (until he/she cleans the `Console` view using the corresponding button ![Detail of the stop button, which force terminates a simulation](img/0014.png)).
 
 As the next image shows, all the simulation runs terminated correctly (`exit value 0`) but second-last one that terminated with `exit value -10`, meaning that the simulation run reached the maximum simulation execution time without achieving the accuracy for all the estimated metrics in the performance model (remember that the maximum simulation execution time and the accuracy are two parameters set in the `Parameters` tab of the `Model`configuration window).
 Therefore, the simulation results are not saved for such run.
 
-<img src="https://github.com/dice-project/DICE-Simulation/raw/master/doc/images/screenshots/0011.png">
+<img src="img/0011.png">
 
 
 ### Simulation results
@@ -143,11 +135,11 @@ The results of a simulation experiment are reported both in textual and graphica
 From the `Invocation Registry` view it is possible to see the estimated performance metrics by right clicking on a particular simulation run
 and selecting from the contextual menu the `Open Simulation Result` option, as shown in the following figure:
 
-<img src="https://github.com/dice-project/DICE-Simulation/raw/master/doc/images/screenshots/0012.png">
+<img src="img/0012.png">
 
 A new view, labeled with the id of the simulation run, pops up above the `Invocation view` as shown in the following figure:
 
-<img src="https://github.com/dice-project/DICE-Simulation/raw/master/doc/images/screenshots/0013.png">
+<img src="img/0013.png">
 
 For each performance metric, selected in the `Filters` tab of the `Model` configuraton window, the estimated mean value is shown.
 
@@ -159,23 +151,23 @@ of the estimated performance metrics against an input parameter, in the range of
 To generate the 2D plots, we consider again the `Invocation Registry` view and right click on the simulation experiment as shown
 in the following figure:
 
-<img src="https://github.com/dice-project/DICE-Simulation/raw/master/doc/images/screenshots/0015.png">
+<img src="img/0015.png">
 
 The contextual menu shows the `Plot Results...` options that launches a wizard for the plot generation.
 The following three figures shows the windows that pop ups in the wizard:
 
 
-<img src="https://github.com/dice-project/DICE-Simulation/raw/master/doc/images/screenshots/0016.png" width="250">
+<img src="img/0016.png" width="250">
 
 
-<img src="https://github.com/dice-project/DICE-Simulation/raw/master/doc/images/screenshots/0017.png" width="250">
+<img src="img/0017.png" width="250">
 
 
-<img src="https://github.com/dice-project/DICE-Simulation/raw/master/doc/images/screenshots/0018.png" width="250">
+<img src="img/0018.png" width="250">
 
 When the three steps are completed the plot file (`data.plot`) is saved in the project and a new view pops-up with the 2D plots.
 The figure below, shows the 2D plot of the utilization metric vs/ the arrival rate.
 The system is clearly not stable for arrival rates greater than 0.14 Hz, this is a reason for the possible long simulation runs that may occur for such parameter configurations.
 
-<img src="https://github.com/dice-project/DICE-Simulation/raw/master/doc/images/screenshots/0019.png">
+<img src="img/0019.png">
 
