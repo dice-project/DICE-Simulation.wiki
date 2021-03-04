@@ -27,7 +27,7 @@ In such a case, first launch the GreatSPN instance, and then explicitly ask for 
 mvn clean verify -Pintegration-tests
 ```
 
-If you changed any of the default configurations of our GreatSPN image, you can update the connection data used for the tests by editing the file [tests/es.unizar.disco.simulation.tests/src/test/resources/config.properties](tests/es.unizar.disco.simulation.tests/src/test/resources/config.properties).
+**If you changed any of the default configurations of our GreatSPN image, YOU MUST UPDATE the connection data used for the tests by editing the file [tests/es.unizar.disco.simulation.tests/src/test/resources/config.properties](tests/es.unizar.disco.simulation.tests/src/test/resources/config.properties).**
 
 ## Preparing a new release
 
