@@ -12,20 +12,27 @@ Quantitative Analysis of Apache Storm Applications: The NewsAsset Case Study. In
 * Abel Gómez, José Merseguer. Una herramienta para evaluar el rendimiento de aplicaciones intensivas en datos: Actas de las XXI Jornadas de Ingeniería del Software y Bases de Datos (JISBD 2016), SISTEDES, Salamanca, Spain (2016). Only in Spanish. http://hdl.handle.net/11705/JISBD/2016/026.
 
 
-## DICE IDE Releases and Documentation
+## DICE Documentation and IDE Releases
 
-The DICE IDE included past versions of the DICE Simulation Tools. Specifically:
+The different features and releases of the DICE Simulation Tool are extensively documented. Specifically, you can find more information about the DICE Simulation tool in the following documents:
 
-* **DICE Simulation Tools v0.1.x - DICE IDE Initial Release (February 2016)**
+* **[D2.2. - Design and quality abstractions - Final version](https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5aff1b416&appId=PPGMS)** (Jan. 2017) and **[D2.4 - Deployment Abstractions - Final version](https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5b20420be&appId=PPGMS)** (Apr. 2017). These deliverable extensively documents the different modeling abstractions provided by DICE (i.e., DICE Profiles), and that can be used in the DICE Simulation Tool.
 
-  We accompanied this release with the [DICE Simulation Tools - Initial version](http://wp.doc.ic.ac.uk/dice-h2020/wp-content/uploads/sites/75/2016/02/D3.2_DICE-simulation-tools-Initial-version.pdf) project deliverable, which provides the motivation for the tools and further details.
+* **[D3.1 - Transformations to analysis models](https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5abac3ce2&appId=PPGMS)** (July 2016). This deliverable describes the model transformation techniques to obtain simulation and verification models from the application models, and more importantly, lists the main MARTE stereotypes that are supported by the DICE Simulation Tool in order to perform such dimulations.
+
+Additionally, the DICE IDE included past versions of the DICE Simulation Tools. Specifically:
+
+* **DICE Simulation Tools v0.1.x - DICE IDE Initial Release (Feb. 2016)**
+
+  We accompanied this release with the [D3.2 - DICE Simulation Tools - Initial version](https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5a5c94750&appId=PPGMS) project deliverable, which provides the motivation for the tools and further details.
 
   A demonstration video of the DICE Simulation Tools (Initial Release) can be found at https://www.youtube.com/watch?v=lZX6IoHgHc0. Please note that the GUI shown in the video differs from the GUI of later versions.
 
-* **DICE Simulation Tools v0.4.x - DICE IDE Intermediate Release (February 2017)**
+* **DICE Simulation Tools v0.4.x - DICE IDE Intermediate Release (Feb. 2017)**
 
-  We accompanied this release with the [DICE Simulation Tools - Intermediate version](http://wp.doc.ic.ac.uk/dice-h2020/wp-content/uploads/sites/75/2017/02/D3.3_DICE-simulation-tools-Intermediate-version.pdf) deliverable, explaining the new invocation UI and functionality.
+  We accompanied this release with the [D3.3 - DICE Simulation Tools - Intermediate version](https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5afe6c1f3&appId=PPGMS) deliverable, explaining the new invocation UI and functionality.
 
 * **DICE Simulation Tools v0.6.x - DICE IDE Final Release (July 2017)**
 
-  We accompanied this release with the [DICE Simulation Tools - Final version](http://wp.doc.ic.ac.uk/dice-h2020/wp-content/uploads/sites/75/2017/08/D3.4_DICE-simulation-tools-Final-version.pdf) deliverable. This version added new profiles and measurement calculators.
+  We accompanied this release with the [D3.4 - DICE Simulation Tools - Final version](https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5b419ef47&appId=PPGMS) deliverable. This version added new profiles and measurement calculators.
+

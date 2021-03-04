@@ -11,6 +11,12 @@
 * [Getting Started: An illustrative example](Getting-Started)
 * [Installing Updates and Simulation Utilities](Installing-Updates-And-Utils)
 
+## Quick Reference
+
+* [Profiles Reference](Profiles-Reference)
+* [MARTE NFP Types Reference](MARTE-NFP-Types-Reference)
+* [UML2 Quick Reference](UML2-Quick-Reference)
+
 ## Developer resources
 
 * [Building from sources](Building-the-Simulation-Tool)

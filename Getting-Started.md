@@ -46,18 +46,18 @@ Therefore, we need to open the  `Run Configurations...` window  either
 by selecting the `Run as -> Run Configurations...` option from the contextual menu associated to the UML model (`Project Explorer` view)
 or by clicking the `clock` button (red marked in the figure below).
 
-<img src="img/0004.png" width="500">
+<p align="center"><img src="img/0004.png" width="500"></p>
 
 #### Selecting the `Run as -> Run Configurations...` option
 In this case we can create a new `DICE Simulation` configuration from scratch from the `Run Configuration...` windows:
 
-<img src="img/0005.png" width="800">
+<p align="center"><img src="img/0005.png" width="800"></p>
 
 #### Clicking the  the `clock` button option
 In this case a `DICE Simulation` configuration is created (called `Model`) that is filled with the information
 retrieved from the UML model profiled with MARTE:
 
-<img src="img/0006.png" width="800">
+<p align="center"><img src="img/0006.png" width="800"></p>
 
 Note that, depending on the annotations defined in the UML model, the `Model` configuration can be partially filled or complete. 
 In the running example it is complete and a simulation experiment can be run without any changes.
@@ -72,7 +72,7 @@ specified in the UML model.
 
 The `Filters` tab of the `Model` configuration is shown in the following figure:
 
-<img src="img/0007.png" width="800">
+<p align="center"><img src="img/0007.png" width="800"></p>
 
 It includes two panels:
 * The `Measure` panel, where it is possible to select/deselect the metrics to be estimated during the simulation experiment: 
@@ -83,7 +83,7 @@ in the `Main` tab.
 
 The `Parameters` tab of the `Model` configuration is shown in the following figure:
 
-<img src="img/0008.png" width="800">
+<p align="center"><img src="img/0008.png" width="800"></p>
 
 It includes `General` and `Simulation parameters` of the [GreatSPN simulator](https://github.com/greatspn/SOURCES).
 In particular, the following are relevant for controlling the duration of a simulation run:
@@ -105,12 +105,12 @@ In the running example, a simulation experiments consists of 10 simulation runs.
 The simulation can be monitored using the `DICE Simulation` perspective that can be set by clicking the `clock` button (red marked in
 the figure below):
 
-<img src="img/0009.png">
+<p align="center"><img src="img/0009.png"></p>
 
 
 The following figure, shows the `DICE Simulation` perspective while the simulation experiment is running.
 
-<img src="img/0010.png">
+<p align="center"><img src="img/0010.png"></p>
 
 In the figure, three key views can be identified: 
 * The `Debug` view that shows information about the `Simulation process` (identifier, state, exit value, etc.); 
@@ -125,7 +125,7 @@ When the simulation finishes, the user can still access to the simulation consol
 As the next image shows, all the simulation runs terminated correctly (`exit value 0`) but second-last one that terminated with `exit value -10`, meaning that the simulation run reached the maximum simulation execution time without achieving the accuracy for all the estimated metrics in the performance model (remember that the maximum simulation execution time and the accuracy are two parameters set in the `Parameters` tab of the `Model`configuration window).
 Therefore, the simulation results are not saved for such run.
 
-<img src="img/0011.png">
+<p align="center"><img src="img/0011.png"></p>
 
 
 ### Simulation results
@@ -135,11 +135,11 @@ The results of a simulation experiment are reported both in textual and graphica
 From the `Invocation Registry` view it is possible to see the estimated performance metrics by right clicking on a particular simulation run
 and selecting from the contextual menu the `Open Simulation Result` option, as shown in the following figure:
 
-<img src="img/0012.png">
+<p align="center"><img src="img/0012.png"></p>
 
 A new view, labeled with the id of the simulation run, pops up above the `Invocation view` as shown in the following figure:
 
-<img src="img/0013.png">
+<p align="center"><img src="img/0013.png"></p>
 
 For each performance metric, selected in the `Filters` tab of the `Model` configuraton window, the estimated mean value is shown.
 
@@ -151,23 +151,20 @@ of the estimated performance metrics against an input parameter, in the range of
 To generate the 2D plots, we consider again the `Invocation Registry` view and right click on the simulation experiment as shown
 in the following figure:
 
-<img src="img/0015.png">
+<p align="center"><img src="img/0015.png"></p>
 
 The contextual menu shows the `Plot Results...` options that launches a wizard for the plot generation.
 The following three figures shows the windows that pop ups in the wizard:
 
-
+<p align="center">
 <img src="img/0016.png" width="250">
-
-
 <img src="img/0017.png" width="250">
-
-
 <img src="img/0018.png" width="250">
+</p>
 
 When the three steps are completed the plot file (`data.plot`) is saved in the project and a new view pops-up with the 2D plots.
 The figure below, shows the 2D plot of the utilization metric vs/ the arrival rate.
 The system is clearly not stable for arrival rates greater than 0.14 Hz, this is a reason for the possible long simulation runs that may occur for such parameter configurations.
 
-<img src="img/0019.png">
+<p align="center"><img src="img/0019.png"></p>
 

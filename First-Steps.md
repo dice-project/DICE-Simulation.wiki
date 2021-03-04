@@ -23,6 +23,10 @@ Assuming that GreatSPN is available in a docker container as explained in the  [
 
 If you are using a different host, or a different authentication method (for example, a SSH key) you only need to specify the connection data accordingly through the `Preferences` view.
 
+**Please note that you can change these settings at any time opening the **Eclipse Preferences Dialog**.**
+
+Also notice that, when the *DICE Simulation Tools* are installed **within the DICE IDE** (and not in standalone mode, as shown in the animation above) **the *Simulation Tools* entry on the left pane will appear inside the *DICE* category.**
+
 ### DICE Simulation Examples
 
 Once the connection data has been set up, you can directly create an example project with an example model using the ***DICE Simulation Examples*** shortcut.
