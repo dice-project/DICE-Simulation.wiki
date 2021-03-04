@@ -35,7 +35,7 @@ As already seen in the previous figures, we can specify model input parameters (
 
 ## Performance analysis 
 A SSH connection to the simulation server must be provided before launching the simulation
-(see the [First-Steps page](https://github.com/dice-project/DICE-Simulation/wiki/First-Steps)). 
+(see the [Configure GreatSPN SSH Connection](First-Steps#configure-greatspn-ssh-connection) section in the [First-Steps page](First-Steps)). 
 The simulation server hosts the GreatSPN tool, which is in charge of computing the performance metrics selected by the user. 
 The SSH connection is configured in Eclipse - Preferences - Simulation Tools - SSH connection. 
 
