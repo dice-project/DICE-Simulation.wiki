@@ -188,7 +188,7 @@ poolSize = (value = 2)
 The following declaration can be used to calculate the utilization of the artifact:
 
 ```
-utilization = (expr = $utilization, source = calc)
+utilization = (expr = $util, source = calc)
 ```
 
 
@@ -213,3 +213,17 @@ The following `poolSize` declarations can be applied to a *Lifeline* to specify 
 ```
 poolSize = (value = 2)
 ```
+
+##  Cheatsheet
+
+Stereotype          | Tagged value                                               | IN/OUT | Applies to    | Goal                                                                           | Example
+------------------- | ---------------------------------------------------------- |:------:| ------------- | ------------------------------------------------------------------------------ | -------
+`GaAnalysisContext` | `context`                                                  | IN     | `Activity`    | Used to specify the variables that may be used in this scenario                | `context = [ $rt, $njobs, $t1, $p1 ]`
+`GaScenario`        | `respT` / `throughput` / `utilization`                     | OUT    | `Activity`    | Used to specify the metrics to be calculated on this `GaScenario`              | `respT = (expr = $rt, unit = s, statQ = mean, source = calc)`
+`GaWorkloadEvent`   | `pattern`                                                  | IN     | `InitialNode` | Used to define the initial workload (users, jobs, etc.) of the initial node(s) | `pattern = (closed = (population = (value = 5)))` <br> `pattern = (closed = (population = (expr = $njobs)))`
+`GaStep`            | `hostDemand`                                               | IN     | `Action`      | Used to define the mean execution time of the `Action`                         | `hostDemand = (value = 2, unit = s)` <br> `hostDemand = (expr = $t1, unit = s)`
+`GaStep`            | `respT` / `throughput` / `utilization` (from `GaScenario`) | OUT    | `Action`      | Used to specify the metrics to be calculated on this `Action`                  | `respT = (expr = $rt, unit = s, statQ = mean, source = calc)`
+`GaStep`            | `prob`                                                     | IN     | `ControlFlow` | Used to specify the probability of the execution paths leaving a `ChoiceNode`  | `prob = (value = 0.8)` <br> `prob = (expr = $p1)`
+`PaLogicalResource` | `poolSize`                                                 | IN     | `Artifact`    | Used to specify the number of instances                                        | `poolSize = (value = 2)`
+`PaLogicalResource` | `utilization`                                              | OUT    | `Artifact`    | Used to calculate the utilization                                              | `utilization = (expr = $util, source = calc)`
+`PaRunTInstance`    | `poolSize`                                                 | IN     | `Lifeline`    | Used to specify the number of threads                                          | `poolSize = (value = 2)`
