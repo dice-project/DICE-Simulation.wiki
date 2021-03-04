@@ -1,3 +1,7 @@
+## v0.7.2 - Minor alpha release
+* Change example project contents (use Posidonia simplified).
+* Select as active the only scenario when there's only one by default
+
 ## v0.7.1 - Minor alpha release
 * Minor release with no changes w.r.t. 0.7.0. Released only with the purpose of testing the update capabilities.
 
