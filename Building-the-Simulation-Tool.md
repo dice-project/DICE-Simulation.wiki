@@ -36,3 +36,20 @@ In order to prepare a new release, it is necessary to change the version of all 
 ```
 mvn clean tycho-versions:set-version -DnewVersion=x.x.x-SNAPSHOT
 ```
+
+## Release checklist
+
+Releases and versions of the DICE Simulation are referenced from several places. This is a check list of things that may need to be checked on every official release:
+
+- [ ] Update version numbers in `MANIFEST.MF`.
+- [ ] Update minimum version in `Require-Bundle` directive in `MANIFEST.MF`.
+- [ ] Update the file `releng/setup/dice.simulation.configuration.latest.setup`.
+- [ ] Create a dedicated setup file for the release in `releng/setup/dice.simulation.configuration.x.x.x.setup`.
+- [ ] Add new release in a dedicated directory in the form [`updates/x.x.x.`](https://dice-project.github.io/DICE-Simulation/updates/x.x.x) to the `gh-pages` branch. The directory with the version number must be a composite update site, pointing to *DICE-Simulation-Utils* with the actual build inside a child directory (see releases >= 0.7.0).
+- [ ] Add new release in the [`updates/build.xml`](https://dice-project.github.io/DICE-Simulation/updates/build.xml) file of the `gh-pages` branch, and regenerate `compositeContents.xml` and `compositeArtifacts.xml`.
+- [ ] Add setup link for eclipse installer in the [`static/installation-links.html`](https://dice-project.github.io/DICE-Simulation/static/installation-links.html) file of `gh-pages` branch.
+- [ ] Update the [compatibility between Eclipse versions and the DICE Simulation Tools](Compatibility-between-Eclipse-versions-and-the-DICE-Simulation-Tools) table (only on major releases).
+- [ ] Add release to [Archived Update Sites](Archived-Update-Sites).
+- [ ] Add setup link in [Installation](Installation#Setup-links).
+- [ ] Update [changelog in the wiki](Changelog).
+- [ ] Create a release in GitHub, tagging it as vx.x.x.
