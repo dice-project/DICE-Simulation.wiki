@@ -5,6 +5,8 @@
 * Upgrade Tycho (and other build dependencies) to version v2.2.0 (Java >= 14 bugfix)
 * Remove some documentation from the sources (and migrate it to the Wiki)
 * Improve tests and their documentation
+* Allow enabling/disabling IConnectionProviders
+* Improve the SSH connection mechanism for tests
 
 ## v0.7.2 - Minor alpha release
 * Change example project contents (use Posidonia simplified).
