@@ -4,6 +4,7 @@ In general, older versions of the DICE Simulation Tool should work in newer Ecli
 
 DICE Simulation Tool version | Eclipse version name                                                                         | Eclipse version number | Minimum Java Version | Supported platforms                             |
 :---------------------------:|:--------------------------------------------------------------------------------------------:|:----------------------:|:--------------------:|:-----------------------------------------------:|
+v1.0.x                       | [Eclipse 2020-12](https://archive.eclipse.org/eclipse/downloads/drops4/R-4.18-202012021800/) | 4.18                   | Java 11              | Windows, Linux, MacOS X (64 bits only)          |
 v0.7.x                       | [Eclipse 2020-12](https://archive.eclipse.org/eclipse/downloads/drops4/R-4.18-202012021800/) | 4.18                   | Java 11              | Windows, Linux, MacOS X (64 bits only)          |
 v0.6.x                       | [Eclipse Neon](https://archive.eclipse.org/eclipse/downloads/drops4/R-4.6-201606061100/)     | 4.6                    | Java 8               | Windows, Linux, MacOS X (all 32 bits & 64 bits) |
 v0.5.x                       | [Eclipse Neon](https://archive.eclipse.org/eclipse/downloads/drops4/R-4.6-201606061100/)     | 4.6                    | Java 8               | Windows, Linux, MacOS X (all 32 bits & 64 bits) |

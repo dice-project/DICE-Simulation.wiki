@@ -23,6 +23,7 @@ First, download the [Eclipse installer](https://www.eclipse.org/downloads/packag
 #### Setup links
 
 * [DICE Simulation Tools (latest)](https://github.com/dice-project/DICE-Simulation/raw/master/releng/setup/dice.simulation.configuration.latest.setup)
+* [DICE Simulation Tools (1.0.0)](https://github.com/dice-project/DICE-Simulation/raw/master/releng/setup/dice.simulation.configuration.1.0.0.setup)
 * [DICE Simulation Tools (0.7.2)](https://github.com/dice-project/DICE-Simulation/raw/master/releng/setup/dice.simulation.configuration.0.7.2.setup)
 * [DICE Simulation Tools (0.7.1)](https://github.com/dice-project/DICE-Simulation/raw/master/releng/setup/dice.simulation.configuration.0.7.1.setup)
 * [DICE Simulation Tools (0.7.0)](https://github.com/dice-project/DICE-Simulation/raw/master/releng/setup/dice.simulation.configuration.0.7.0.setup)

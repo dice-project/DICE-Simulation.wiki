@@ -1,9 +1,17 @@
+## v1.0.0 - Major stable release
+* Add more example models to the *DICE Simulation Examples* project
+* Improve documentation of the example projects
+* Small changes and bugfixes in the *DICE Simulation Examples* wizard
+* Upgrade Tycho (and other build dependencies) to version v2.2.0 (Java >= 14 bugfix)
+* Remove some documentation from the sources (and migrate it to the Wiki)
+* Improve tests and their documentation
+
 ## v0.7.2 - Minor alpha release
 * Change example project contents (use Posidonia simplified).
 * Select as active the only scenario when there's only one by default
 
 ## v0.7.1 - Minor alpha release
-* Minor release with no changes w.r.t. 0.7.0. Released only with the purpose of testing the update capabilities.
+* Minor release with no changes w.r.t. 0.7.0 (released only with the purpose of testing the update capabilities)
 
 ## v0.7.0 - Major alpha release
 * Migrate to latest Eclipse version (2020-12) and increase required version numbers
@@ -15,7 +23,7 @@
 * Check and complete licensing and copyright comments in all source files
 * Refactor Graphviz plug-in (and move it to DICE-Simulation-Utils)
 * Fix #3
-* Fix color issue in Invocations view when running the Simulation tool in desktops with a dark (or partly-dark) theme (e.g., Gnome default).
+* Fix color issue in Invocations view when running the Simulation tool in desktops with a dark (or partly-dark) theme (e.g., Gnome default)
 * Change default SSH auth provider from KEY to PASSWORD
 * Add support for arrays in default values for variables in GaAnalysisContext
 * Enable DICE Simulation items in quickstart page when not running in DICE IDE
