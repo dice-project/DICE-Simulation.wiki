@@ -17,12 +17,12 @@
 * [MARTE NFP Types Reference](MARTE-NFP-Types-Reference)
 * [UML2 Quick Reference](UML2-Quick-Reference)
 
-## Developer resources
+## [Developer Resources](Developer-Resources)
 
 * [Building from sources](Building-the-Simulation-Tool)
 * [Eclipse and Java versions compatibility](Compatibility-between-Eclipse-versions-and-the-DICE-Simulation-Tools)
 
-## Additional resources
+## Additional Resources
 
 * [Publications, References and Links](Publications-and-Additional-Resources)
 * [Changelog](Changelog)
