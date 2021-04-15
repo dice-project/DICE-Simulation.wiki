@@ -43,6 +43,7 @@ Releases and versions of the DICE Simulation are referenced from several places.
 
 - [ ] Update version numbers in `MANIFEST.MF`.
 - [ ] Update minimum version in `Require-Bundle` directive in `MANIFEST.MF`.
+- [ ] Refresh dependencies in `feature.xml` files.
 - [ ] Add release x.x.x to the file `releng/setup/dice.simulation.catalog.setup`.
 - [ ] Create a dedicated setup file for the release in `releng/setup/dice.simulation.configuration.x.x.x.setup`.
 - [ ] Add new release in a dedicated directory in the form [`updates/x.x.x.`](https://dice-project.github.io/DICE-Simulation/updates/x.x.x) to the `gh-pages` branch. The directory with the version number must be a composite update site, pointing to *DICE-Simulation-Utils* with the actual build inside a child directory (see releases >= 0.7.0).
