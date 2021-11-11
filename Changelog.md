@@ -3,7 +3,7 @@
 * Changes in the dependencies and build system:
   * Remove JBoss Tycho workaround to build the P2 Update Site
   * Update Tycho to version 2.5.0 (which makes unnecessary the JBoss workaround)
-  * Add Papyrus update site explicitly to target platform and category.xml (since Papyrus seems to be randomly included/excuded from the "stable" releases of Eclipse)
+  * Add Papyrus update site explicitly to target platform and category.xml (since Papyrus seems to be randomly included/excluded from the "stable" releases of Eclipse)
   * Add Eclipse XWT update site (required by Papyrus)
 
 ## v1.0.0 - Major stable release
