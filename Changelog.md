@@ -1,3 +1,11 @@
+## v1.1.0 - Minor stable release
+* Migrate to Eclipse 2021-09
+* Changes in the dependencies and build system:
+  * Remove JBoss Tycho workaround to build the P2 Update Site
+  * Update Tycho to version 2.5.0 (which makes unnecessary the JBoss workaround)
+  * Add Papyrus update site explicitly to target platform and category.xml (since Papyrus seems to be randomly included/excuded from the "stable" releases of Eclipse)
+  * Add Eclipse XWT update site (required by Papyrus)
+
 ## v1.0.0 - Major stable release
 * Add more example models to the *DICE Simulation Examples* project
 * Improve documentation of the example projects
