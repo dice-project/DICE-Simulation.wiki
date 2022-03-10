@@ -80,7 +80,8 @@ Literals: `Hz`, `kHz`, `MHz`, `GHz`, `rpm`
 #### `MARTE_Library::BasicNFP_Types::ArrivalPattern`
 * `closed`: ClosedPattern [0..1]
   It describes a workload characterized by a fixed number of active or potential users or jobs that cycle between executing the scenario.
-* ~~`open`: OpenPattern [0..1]~~
+* `open`: OpenPattern [0..1]
+  It describes a workload that is modeled as a stream of requests that arrive at a given rate in some predetermined pattern (such as Poisson arrivals)
 * ~~`periodic`: PeriodicPattern [0..1]~~
 * ~~`aperiodic`: AperiodicPattern [0..1]~~
 * ~~`sporadic`: SporadicPattern [0..1]~~
@@ -91,7 +92,8 @@ Literals: `Hz`, `kHz`, `MHz`, `GHz`, `rpm`
 
 * `population`: NFP_Integer [0..1]
   The size of the workload (number of system users).
-* ~~`extDelay`: NFP_Duration [0..1]~~
+* `extDelay`: NFP_Duration [0..1]
+The delay between the end of one response and the start of the next for each member of the population of system users.
 
 <p align="center">
 <a href="img/marte_nfps_a.jpg">
