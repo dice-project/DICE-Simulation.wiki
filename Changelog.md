@@ -1,3 +1,6 @@
+## v1.1.1 - Minor stable release
+* Fix bug in QVTO transformations, where the use of the "value" tagged value for `NFP_Duration` and `NFP_Frequency` was generating invalid firing rates in the generated GSPN.
+
 ## v1.1.0 - Minor stable release
 * Migrate to Eclipse 2021-09
 * Changes in the dependencies and build system:
