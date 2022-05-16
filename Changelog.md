@@ -1,3 +1,7 @@
+## v1.2.0 - Minor stable release
+* Update PNML Framework dependency (2.2.16 -> 2.2.17).
+* Add new `product` project, to generate pre-built distributions of the DICE Simulation tool ready to be executed.
+
 ## v1.1.1 - Minor stable release
 * Fix bug in QVTO transformations, where the use of the "value" tagged value for `NFP_Duration` and `NFP_Frequency` was generating invalid firing rates in the generated GSPN.
 
