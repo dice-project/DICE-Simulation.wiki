@@ -1,4 +1,12 @@
-## Option A: Installing from scratch
+## Option A: Download a pre-built package
+
+From version 1.2.0 on, you can find pre-built packages ready to be executed in [the releases section](https://github.com/dice-project/DICE-Simulation/releases).
+
+Just download the package for your platform (Windows, Linux, or MacOSX), decompress the ZIP file, and run the `dice-simulation.exe` / `dice-simulation` executable.
+
+Pre-built packages also include a built-in Java 11 JRE, so no previous installation of a Java runtime is required to execute the _DICE Simulation tool_.
+
+## Option B: Installing from scratch
 
 The recommended way to install the DICE Simulation Tool from scratch is just using the [Eclipse installer](https://www.eclipse.org/downloads/packages/installer).
 
@@ -6,7 +14,7 @@ The recommended way to install the DICE Simulation Tool from scratch is just usi
 
 You have several alternative ways of using the Eclipse installer to install the DICE Simulation tool.
 
-### Option A1: Using the installer in portable mode
+### Option B1: Using the installer in portable mode
 
 First, download the [Eclipse installer](https://www.eclipse.org/downloads/packages/installer) and execute it. Then:
 
@@ -33,14 +41,14 @@ First, download the [Eclipse installer](https://www.eclipse.org/downloads/packag
 * [DICE Simulation Tools (0.7.1)](https://github.com/dice-project/DICE-Simulation/raw/master/releng/setup/dice.simulation.configuration.0.7.1.setup)
 * [DICE Simulation Tools (0.7.0)](https://github.com/dice-project/DICE-Simulation/raw/master/releng/setup/dice.simulation.configuration.0.7.0.setup)
 
-### Option A2: Using a persistent installer or registering the installer to be persistent
+### Option B2: Using a persistent installer or registering the installer to be persistent
 
 You can also opt for installing the installer in your system (if you have not done it before). This can be done by opening the side menu of the installer (the three horizontal lines on the top right corner, or `CTRL + M` / `COMMAND + M`), and enabling the option *WEB LINKS...*. The installer will ask for permission to register a handler for web links and to store itself in a permanent location.
 
 Once you already have a permanent installer in your system, you can simply open any of the installation links with the `eclipse+installer:` protocol available at https://dice-project.github.io/DICE-Simulation/static/installation-links.html
 
 
-## Option B (only for advanced users): Installing on top of an existing Eclipse installation
+## Option C (only for advanced users): Installing on top of an existing Eclipse installation
 
 In the running Eclipse instance, go to `Help -> Install New Software...` and use https://dice-project.github.io/DICE-Simulation/updates as the URL for the update site to install the latest version.
 
