@@ -25,6 +25,7 @@ First, download the [Eclipse installer](https://www.eclipse.org/downloads/packag
 > **NOTE: If _latest_ version installation fails with unmet dependencies, install a specific (numeric) version instead. _Latest_ installation may break when upstream repositories are updated inadvertently.**
 
 * [DICE Simulation Tools (latest)](https://github.com/dice-project/DICE-Simulation/raw/master/releng/setup/dice.simulation.configuration.latest.setup)
+* [DICE Simulation Tools (1.2.0)](https://github.com/dice-project/DICE-Simulation/raw/master/releng/setup/dice.simulation.configuration.1.2.0.setup)
 * [DICE Simulation Tools (1.1.1)](https://github.com/dice-project/DICE-Simulation/raw/master/releng/setup/dice.simulation.configuration.1.1.1.setup)
 * [DICE Simulation Tools (1.1.0)](https://github.com/dice-project/DICE-Simulation/raw/master/releng/setup/dice.simulation.configuration.1.1.0.setup)
 * [DICE Simulation Tools (1.0.0)](https://github.com/dice-project/DICE-Simulation/raw/master/releng/setup/dice.simulation.configuration.1.0.0.setup)
