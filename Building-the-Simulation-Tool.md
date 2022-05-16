@@ -37,6 +37,15 @@ In order to prepare a new release, it is necessary to change the version of all 
 mvn clean tycho-versions:set-version -DnewVersion=x.x.x-SNAPSHOT
 ```
 
+## Generate pre-build product
+
+Generating pre-build products of the DICE Simulation tool is costly. For that reason, the generation is disabled by default.
+To generate the pre-build products, it is necessary to activate the `build-products` profile:
+
+```
+mvn clean verify -Pbuild-products
+```
+
 ## Release checklist
 
 Releases and versions of the DICE Simulation are referenced from several places. This is a check list of things that may need to be checked on every official release:
