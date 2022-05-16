@@ -29,21 +29,21 @@ mvn clean verify -Pintegration-tests
 
 **If you changed any of the default configurations of our GreatSPN image, YOU MUST UPDATE the connection data used for the tests by editing the file [tests/es.unizar.disco.simulation.tests/src/test/resources/config.properties](tests/es.unizar.disco.simulation.tests/src/test/resources/config.properties).**
 
-## Preparing a new release
-
-In order to prepare a new release, it is necessary to change the version of all plugins, features, and pom.xml files at a time. To do this, simply execute (where x.x.x must be replaced by the desired version number):
-
-```
-mvn clean tycho-versions:set-version -DnewVersion=x.x.x-SNAPSHOT
-```
-
-## Generate pre-build product
+## Generate pre-built product
 
 Generating pre-build products of the DICE Simulation tool is costly. For that reason, the generation is disabled by default.
 To generate the pre-build products, it is necessary to activate the `build-products` profile:
 
 ```
 mvn clean verify -Pbuild-products
+```
+
+## Preparing a new release
+
+In order to prepare a new release, it is necessary to change the version of all plugins, features, and pom.xml files at a time. To do this, simply execute (where x.x.x must be replaced by the desired version number):
+
+```
+mvn clean tycho-versions:set-version -Pbuild-products -DnewVersion=x.x.x-SNAPSHOT
 ```
 
 ## Release checklist
