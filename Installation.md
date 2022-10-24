@@ -30,9 +30,9 @@ First, download the [Eclipse installer](https://www.eclipse.org/downloads/packag
 
 #### Setup links
 
-> **NOTE: If _latest_ version installation fails with unmet dependencies, install a specific (numeric) version instead. _Latest_ installation may break when upstream repositories are updated inadvertently.**
+> **NOTE: We strongly recommend installing a specific (numeric) version. _Latest_ installation may break with unmet dependencies when upstream repositories are updated inadvertently.**
 
-* [DICE Simulation Tools (latest)](https://github.com/dice-project/DICE-Simulation/raw/master/releng/setup/dice.simulation.configuration.latest.setup)
+* [DICE Simulation Tools (1.3.0)](https://github.com/dice-project/DICE-Simulation/raw/master/releng/setup/dice.simulation.configuration.1.3.0.setup)
 * [DICE Simulation Tools (1.2.0)](https://github.com/dice-project/DICE-Simulation/raw/master/releng/setup/dice.simulation.configuration.1.2.0.setup)
 * [DICE Simulation Tools (1.1.1)](https://github.com/dice-project/DICE-Simulation/raw/master/releng/setup/dice.simulation.configuration.1.1.1.setup)
 * [DICE Simulation Tools (1.1.0)](https://github.com/dice-project/DICE-Simulation/raw/master/releng/setup/dice.simulation.configuration.1.1.0.setup)
@@ -40,6 +40,10 @@ First, download the [Eclipse installer](https://www.eclipse.org/downloads/packag
 * [DICE Simulation Tools (0.7.2)](https://github.com/dice-project/DICE-Simulation/raw/master/releng/setup/dice.simulation.configuration.0.7.2.setup)
 * [DICE Simulation Tools (0.7.1)](https://github.com/dice-project/DICE-Simulation/raw/master/releng/setup/dice.simulation.configuration.0.7.1.setup)
 * [DICE Simulation Tools (0.7.0)](https://github.com/dice-project/DICE-Simulation/raw/master/releng/setup/dice.simulation.configuration.0.7.0.setup)
+
+* [DICE Simulation Tools (latest)](https://github.com/dice-project/DICE-Simulation/raw/master/releng/setup/dice.simulation.configuration.latest.setup)
+
+
 
 ### Option B2: Using a persistent installer or registering the installer to be persistent
 
