@@ -4,6 +4,10 @@
 * Remove explicit dependencies from Papyrus and XWT
 * Revert PNML dependency to 2.2.16, since 2.2.17 is not final, and may be subject to future changes in the Update Site, thus breaking the Eclipse installer-based installation
 * Upgrade BIRT from version 4.6 to version 4.10. BIRT 4.6 includes an old version of Batik, causing an incompatibility between versions (version 1.6 and 1.14, which are resolved as dependencies of BIRT and GMF respectively)
+* Disable PDF export in plot editor since dependency tree of `org.eclipse.birt.chart.device.pdf` is broken and fails with different `java.lang.NoClassDefFoundError`s
+
+Dependency tree of org.eclipse.birt.chart.device.pdf is broken and fails
+with different java.lang.NoClassDefFoundError
 * Fix `product` archival process, using `maven-assembly-plugin` instead of `archive-products`, because, when compiling in Windows, we need to manually set exec permissions in the generated `.tar.gz` product files for Linux and MacOSX
 * Use HTTPs in all dependencies' update sites
 
