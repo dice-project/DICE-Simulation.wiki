@@ -1,7 +1,7 @@
 ## v1.3.0 - Minor stable release
 * Revert PNML Framework dependency (2.2.17 -> 2.2.16) since the new PNML site transitively includes the latest version of Eclipse when
 resolving dependencies, causing an incompatibility between Batik versions (version 1.6 and 1.14, which are resolved as dependencies of BIRT and GMF respectively)
-* Fix `product` archival process, using `maven-assembly-plugin` instead of `archive-products`. This is required since, when compiling in Windows, we need to manually set exec permissions in the generated .tar.gz product files for Linux and MacOSX.
+* Fix `product` archival process, using `maven-assembly-plugin` instead of `archive-products`. This is required since, when compiling in Windows, we need to manually set exec permissions in the generated `.tar.gz` product files for Linux and MacOSX.
 
 ## v1.2.0 - Minor stable release
 * Update PNML Framework dependency (2.2.16 -> 2.2.17).
