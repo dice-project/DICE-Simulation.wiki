@@ -1,6 +1,7 @@
 ## v1.3.0 - Minor stable release
 * Revert PNML dependency to 2.2.16, since 2.2.17 is not final, and may be subject to future changes in the Update Site, thus breaking the Eclipse installer-based installation.
 * Upgrade BIRT from version 4.6 to version 4.9. BIRT 4.6 includes an old version of Batik, causing an incompatibility between versions (version 1.6 and 1.14, which are resolved as dependencies of BIRT and GMF respectively).
+* Remove support for PDF export in plot editor, since `org.eclipse.birt.chart.device.pdf` causes a constraint violation (Unable to resolve resource `org.eclipse.birt.chart.device.pdf` because it is exposed to package 'org.w3c.dom.events' from resources `org.w3c.dom.events` and `org.eclipse.osgi` via two dependency chains.)
 * Fix `product` archival process, using `maven-assembly-plugin` instead of `archive-products`. This is required since, when compiling in Windows, we need to manually set exec permissions in the generated `.tar.gz` product files for Linux and MacOSX.
 
 ## v1.2.0 - Minor stable release
