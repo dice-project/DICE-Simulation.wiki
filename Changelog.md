@@ -1,16 +1,16 @@
 ## v1.3.0 - Minor stable release
-* Upgrade to Eclipse 2022-06 to avoid `org.w3c.dom.events` constraint violation.
-* Remove explicit dependency from XWT.
-* Revert PNML dependency to 2.2.16, since 2.2.17 is not final, and may be subject to future changes in the Update Site, thus breaking the Eclipse installer-based installation.
-* Upgrade BIRT from version 4.6 to version 4.9. BIRT 4.6 includes an old version of Batik, causing an incompatibility between versions (version 1.6 and 1.14, which are resolved as dependencies of BIRT and GMF respectively).
-* Fix `product` archival process, using `maven-assembly-plugin` instead of `archive-products`. This is required since, when compiling in Windows, we need to manually set exec permissions in the generated `.tar.gz` product files for Linux and MacOSX.
+* Upgrade to Eclipse 2022-06 to avoid `org.w3c.dom.events` constraint violation
+* Remove explicit dependency from XWT
+* Revert PNML dependency to 2.2.16, since 2.2.17 is not final, and may be subject to future changes in the Update Site, thus breaking the Eclipse installer-based installation
+* Upgrade BIRT from version 4.6 to version 4.9. BIRT 4.6 includes an old version of Batik, causing an incompatibility between versions (version 1.6 and 1.14, which are resolved as dependencies of BIRT and GMF respectively)
+* Fix `product` archival process, using `maven-assembly-plugin` instead of `archive-products`, because, when compiling in Windows, we need to manually set exec permissions in the generated `.tar.gz` product files for Linux and MacOSX
 
 ## v1.2.0 - Minor stable release
-* Update PNML Framework dependency (2.2.16 -> 2.2.17).
-* Add new `product` project, to generate pre-built distributions of the DICE Simulation tool ready to be executed.
+* Update PNML Framework dependency (2.2.16 -> 2.2.17)
+* Add new `product` project, to generate pre-built distributions of the DICE Simulation tool ready to be executed
 
 ## v1.1.1 - Minor stable release
-* Fix bug in QVTO transformations, where the use of the "value" tagged value for `NFP_Duration` and `NFP_Frequency` was generating invalid firing rates in the generated GSPN.
+* Fix bug in QVTO transformations, where the use of the "value" tagged value for `NFP_Duration` and `NFP_Frequency` was generating invalid firing rates in the generated GSPN
 
 ## v1.1.0 - Minor stable release
 * Migrate to Eclipse 2021-09
@@ -60,7 +60,7 @@
 * Bug fix: DICE Simulator can now process the results of new GreatSPN versions (i.e., DICE Simulator parses the stdout of the WNSIM binary)
 
 ## v0.6.4 - Minor alpha release
-* Improvement in the computation of the performance calculators for DPIM-Sequence Diagrams (i.e., response time and throughput).
+* Improvement in the computation of the performance calculators for DPIM-Sequence Diagrams (i.e., response time and throughput)
 
 ## v0.6.3 - Minor alpha release
 * Bug fixing in performance calculators of DPIM-Sequence Diagrams
