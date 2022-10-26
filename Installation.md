@@ -1,4 +1,4 @@
-## Option A: Download a pre-built package
+## Option A: Download a pre-built package [RECOMMENDED]
 
 From version 1.2.0 on, you can find pre-built packages ready to be executed in [the releases section](https://github.com/dice-project/DICE-Simulation/releases).
 
