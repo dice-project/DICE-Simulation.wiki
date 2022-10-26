@@ -2,10 +2,11 @@
 
 From version 1.2.0 on, you can find pre-built packages ready to be executed in [the releases section](https://github.com/dice-project/DICE-Simulation/releases).
 
-Just download the package for your platform (Windows, Linux, or MacOSX), decompress the ZIP file, and run the `dice-simulation.exe` / `dice-simulation` executable.
+Just download the package for your platform (Windows, Linux, or MacOSX), decompress the ZIP/TAR.GZ file, and run the `dice-simulation.exe` / `dice-simulation` executable.
 
-Pre-built packages also include a built-in Java 11 JRE, so no previous installation of a Java runtime is required to execute the _DICE Simulation tool_.
+Pre-built packages also include a built-in JRE, so no previous installation of Java is required to execute the _DICE Simulation tool_.
 
+**NOTE for Mac OS X users:** The pre-compiled package is an unsigned application, and as such, Gatekeeper may consider it unsafe. In such a case, run the following command to mark the application as trusted: `xattr -d com.apple.quarantine Eclipse.app`.
 ## Option B: Installing from scratch
 
 The recommended way to install the DICE Simulation Tool from scratch is just using the [Eclipse installer](https://www.eclipse.org/downloads/packages/installer).
