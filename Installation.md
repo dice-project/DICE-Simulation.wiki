@@ -7,9 +7,10 @@ Just download the package for your platform (Windows, Linux, or MacOSX), decompr
 Pre-built packages also include a built-in JRE, so no previous installation of Java is required to execute the _DICE Simulation tool_.
 
 **NOTE for Mac OS X users:** The pre-compiled package is an unsigned application, and as such, Gatekeeper may consider it unsafe. In such a case, run the following command to mark the application as trusted: `xattr -d com.apple.quarantine Eclipse.app`.
+
 ## Option B: Installing from scratch
 
-The recommended way to install the DICE Simulation Tool from scratch is just using the [Eclipse installer](https://www.eclipse.org/downloads/packages/installer).
+To install the DICE Simulation Tool from scratch you need the [Eclipse installer](https://www.eclipse.org/downloads/packages/installer).
 
 **IMPORTANT:** The Eclipse installer installs everything on demand using your Internet connection. The installation may take a long time in slow connections and may be affected by traffic peaks in the Eclipse mirrors.
 
