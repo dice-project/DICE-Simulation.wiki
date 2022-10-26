@@ -1,5 +1,7 @@
 ## Related Publications
 
+* Simona Bernardi, Abel Gómez, José Merseguer, Diego Perez-Palacin, José Ignacio Requeno. DICE simulation: a tool for software performance assessment at the design stage. Autom Softw Eng 29, 36 (2022). https://doi.org/10.1007/s10515-022-00335-z
+
 * Simona Bernardi, Juan L. Domínguez, Abel Gómez, Christophe Joubert, José Merseguer, Diego Perez-Palacin, José Ignacio Requeno, Alberto Romeu: A systematic approach for performance assessment using process mining - An industrial experience report. Empir. Softw. Eng. 23(6): 3394-3441 (2018). https://doi.org/10.1007/s10664-018-9606-9.
 
 * José Ignacio Requeno, José Merseguer, Simona Bernardi, Diego Perez-Palacin, Giorgos Giotis, Vasilis K. Papanikolaou:
