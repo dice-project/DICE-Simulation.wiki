@@ -7,7 +7,7 @@ In any case, if you plan to manually install the DICE Simulation Tool on top of 
 ## GreatSPN
 
 In order to execute simulations, the DICE Simulation Tool requires an installation of [GreatSPN](https://github.com/greatspn/SOURCES) running on a Linux server and accessible via SSH.
-Fortunately, we provide a Docker image to execute GreatSPN, which can be executed in any of the [Docker supported platforms (Windows, Linux, MacOSX)](https://docs.docker.com/engine/faq/#does-docker-run-on-linux-macos-and-windows) with minimal user intervention.
+Fortunately, we provide a Docker image to execute GreatSPN, which can be executed in any of the [Docker supported platforms (Windows, Linux, MacOSX)](https://docs.docker.com/engine/install/) with minimal user intervention.
 
 See https://docs.docker.com/get-docker/ for the Docker installation instructions.
 
